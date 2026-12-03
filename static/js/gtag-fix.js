@@ -1,22 +1,10 @@
-// Fix for "window.gtag is not a function" error
-(function() {
-  // Wait for gtag to be available
-  function waitForGtag() {
-    if (typeof window.gtag !== 'undefined') {
-      return;
-    }
-    
-    // If gtag is not available after 2 seconds, create a dummy function
-    setTimeout(function() {
-      if (typeof window.gtag === 'undefined') {
-        window.gtag = function() {
-          console.warn('gtag not loaded, tracking disabled');
-        };
-      }
-    }, 2000);
+// Make window.gtag callable before Docusaurus client modules run.
+// The gtag plugin calls window.gtag on route updates; if Google's script has
+// not loaded yet, this stub absorbs the calls instead of throwing.
+(function () {
+  if (typeof window.gtag !== 'function') {
+    window.gtag = function () {
+      // no-op until the real gtag script replaces this stub
+    };
   }
-
-  // Run immediately and also on DOM content loaded
-  waitForGtag();
-  document.addEventListener('DOMContentLoaded', waitForGtag);
-})(); 
+})();
