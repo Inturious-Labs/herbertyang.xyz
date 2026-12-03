@@ -3,6 +3,7 @@ import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 
 import styles from './index.module.css';
+import NewsletterSignup from '@site/src/components/NewsletterSignup';
 
 const sections = [
   {
@@ -78,6 +79,13 @@ export default function Home() {
               </ul>
             </div>
           </div>
+
+          <NewsletterSignup
+            variant="compact"
+            heading="Get new blog posts by email"
+            description="Occasional notes on life, work, and everything in between."
+            source="home"
+          />
         </div>
         <div className={styles.grid}>
           {sections.map((section) => (
