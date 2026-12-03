@@ -1,5 +1,6 @@
 ---
 title: "纪念洪楚老师"
+description: "王茜回忆华师一附中1994届高三9班班主任洪楚老师：他的开班仪式、语文课、篆刻与墙上的作文，以及那份热爱如何影响学生一生。"
 slug: huashiyi-memory-of-hong-chu-teacher
 date: 2024-06-22
 tags: [2024, huashiyi]

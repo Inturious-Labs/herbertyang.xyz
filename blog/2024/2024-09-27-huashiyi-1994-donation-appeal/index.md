@@ -1,5 +1,6 @@
 ---
 title: "华师一94届捐款倡议书"
+description: "华师一附中1994届毕业三十年金秋聚会组委会发起捐款倡议：自愿为母校校友基金捐款，10月10日截止，附二维码与小程序入口。"
 slug: huashiyi-1994-donation-appeal
 date: 2024-09-27
 tags: [2024, huashiyi]

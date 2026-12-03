@@ -1,5 +1,6 @@
 ---
 title: "华师一94届6月24日浅聚，熟悉的感觉从未更改！【附聚会留念照片】"
+description: "华师一附中94届同学2024年6月24日在武汉浅聚：羽毛球、东升酒楼晚宴与老同学的近况，附聚会留念照片。"
 slug: huashiyi-1994-june-gathering
 date: 2024-07-04
 tags: [2024, huashiyi, journey]

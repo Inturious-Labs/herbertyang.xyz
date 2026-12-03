@@ -1,5 +1,6 @@
 ---
 title: "倒计时20天-金秋返校全流程"
+description: "华师一附中1994届金秋返校聚会倒计时20天：三天流程、返校大会安排、晚宴与自由活动选项。"
 slug: huashiyi-1994-reunion-countdown
 date: 2024-09-29
 tags: [2024, huashiyi, journey]

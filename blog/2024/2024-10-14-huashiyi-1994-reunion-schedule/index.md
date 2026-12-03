@@ -1,5 +1,6 @@
 ---
 title: "金秋聚会正式流程"
+description: "华师一附中1994届金秋聚会三日正式流程：10月18日至20日的入住、返校大会、晚宴、茶话会与着装建议，附地图和色卡。"
 slug: huashiyi-1994-reunion-schedule
 date: 2024-10-14
 tags: [2024, huashiyi, journey]
