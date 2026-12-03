@@ -12,11 +12,13 @@ comments: true
 
 ![华师一94届欢迎回家](./img/reunion-welcome-poster.jpg)
 
+华师一附中1994届金秋聚会（10月18日至20日）的三日流程，含入住、返校大会、晚宴与茶话会安排。
+
+<!-- truncate -->
+
 ## 金秋聚会三日流程
 
 <video controls playsinline preload="metadata" src="/video/huashiyi/schedule.mp4"></video>
-
-<!-- truncate -->
 
 ## A · 10月18日 周五
 

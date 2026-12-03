@@ -12,11 +12,13 @@ comments: true
 
 ![华师一94届欢迎回家](./img/reunion-welcome-poster.jpg)
 
+华师一附中1994届金秋返校聚会倒计时20天，三天流程与返校大会安排如下。
+
+<!-- truncate -->
+
 ## 金秋聚会流程
 
 <video controls playsinline preload="metadata" src="/video/huashiyi/countdown.mp4"></video>
-
-<!-- truncate -->
 
 ## DAY 1 · 10月18日 周五
 

@@ -12,13 +12,13 @@ comments: true
 
 ![华师一94届6月24日浅聚](./img/june-gathering-cover.jpg)
 
-## 小聚 Get Together 94届
-
-高朋满座，把盏言欢
-
 这次在武汉，见到了很多高中老同学，老朋友，又回到了无忧无虑的中学时光。
 
 <!-- truncate -->
+
+## 小聚 Get Together 94届
+
+高朋满座，把盏言欢
 
 ![羽毛球馆](./img/june-gathering-01.jpg)
 
