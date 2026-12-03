@@ -159,6 +159,10 @@ const config = {
                 label: 'Tags',
                 to: '/blog/tags',
               },
+              {
+                label: 'Newsletter',
+                href: 'https://buttondown.com/herbertyang-blog',
+              },
             ],
           },
           {

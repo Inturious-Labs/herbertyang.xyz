@@ -14,6 +14,7 @@ import TOC from '@theme/TOC';
 import ContentVisibility from '@theme/ContentVisibility';
 import BrowserOnly from '@docusaurus/BrowserOnly';
 import TipLink from '@site/src/components/TipLink';
+import NewsletterSignup from '@site/src/components/NewsletterSignup';
 
 function RapportComments() {
   return (
@@ -64,6 +65,7 @@ function BlogPostPageContent({sidebar, children}) {
 
   const shouldShowRapport = frontMatter?.enable_rapport === true;
   const shouldShowTip = frontMatter?.hideTip !== true;
+  const shouldShowNewsletter = frontMatter?.hideNewsletter !== true;
   // permalink is like /blog/2026/some-post; the last segment identifies the post.
   const slug = metadata.permalink.split('/').filter(Boolean).pop();
 
@@ -82,6 +84,15 @@ function BlogPostPageContent({sidebar, children}) {
       <ContentVisibility metadata={metadata} />
 
       <BlogPostItem>{children}</BlogPostItem>
+
+      {shouldShowNewsletter && (
+        <NewsletterSignup
+          variant="inline"
+          heading="Get new blog posts in your inbox"
+          description="If this piece was useful, subscribe for occasional notes on life, work, and everything in between."
+          source={`blog-post:${slug}`}
+        />
+      )}
 
       {shouldShowTip && <TipLink slug={slug} />}
 

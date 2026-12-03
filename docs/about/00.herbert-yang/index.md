@@ -170,6 +170,7 @@ keywords: [Herbert Yang, blog, photography, cookbook, Stanford, Sloan Fellow, Si
 `}</style>
 
 import LangToggle from '@site/src/components/LangToggle';
+import NewsletterSignup from '@site/src/components/NewsletterSignup';
 
 <div className="bcard">
   <LangToggle />
@@ -203,6 +204,10 @@ import LangToggle from '@site/src/components/LangToggle';
         <span className="bcard-project-name">Remnants of Globalization</span><br/>
         <a href="https://remnants.herbertyang.xyz?utm_source=businesscard&utm_medium=social&utm_campaign=hyx_about"><span className="bcard-project-desc">Anthology of humans of globalization</span></a>
       </div>
+      <div>
+        <span className="bcard-project-name">Herbert Yang's Blog</span><br/>
+        <a href="/blog"><span className="bcard-project-desc">Occasional notes on life, work, and everything in between</span></a>
+      </div>
     </div>
   </div>
 
@@ -231,6 +236,10 @@ import LangToggle from '@site/src/components/LangToggle';
         <span className="bcard-project-name">Remnants of Globalization</span><br/>
         <a href="https://remnants.herbertyang.xyz?utm_source=businesscard&utm_medium=social&utm_campaign=hyx_about"><span className="bcard-project-desc">全球化潮起潮落中的人物故事</span></a>
       </div>
+      <div>
+        <span className="bcard-project-name">Herbert Yang's Blog</span><br/>
+        <a href="/blog"><span className="bcard-project-desc">关于生活、工作与一切的随笔</span></a>
+      </div>
     </div>
   </div>
 
@@ -246,6 +255,13 @@ import LangToggle from '@site/src/components/LangToggle';
     <a href="mailto:hello@herbertyang.xyz">hello@herbertyang.xyz</a><br/>
     <a href="https://inturious.com?utm_source=businesscard&utm_medium=social&utm_campaign=hyx_about">https://inturious.com</a>
   </div>
+
+  <NewsletterSignup
+    variant="compact"
+    heading="Subscribe to Herbert Yang's Blog"
+    description="Get new posts by email. No spam; unsubscribe anytime."
+    source="about"
+  />
 </div>
 
 <hr className="bcard-divider" />
