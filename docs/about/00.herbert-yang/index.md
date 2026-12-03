@@ -258,8 +258,8 @@ import NewsletterSignup from '@site/src/components/NewsletterSignup';
 
   <NewsletterSignup
     variant="compact"
-    heading="Subscribe to Herbert Yang's Blog"
-    description="Get new posts by email. No spam; unsubscribe anytime."
+    heading="Stay in touch with Herbert"
+    description="Check out my latest adventures, projects, reflections, and ideas."
     source="about"
   />
 </div>

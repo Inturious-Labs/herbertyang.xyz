@@ -82,8 +82,8 @@ export default function Home() {
 
           <NewsletterSignup
             variant="compact"
-            heading="Get new blog posts by email"
-            description="Occasional notes on life, work, and everything in between."
+            heading="Stay in touch with Herbert"
+            description="Check out my latest adventures, projects, reflections, and ideas."
             source="home"
           />
         </div>

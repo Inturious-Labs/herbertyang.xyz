@@ -88,8 +88,8 @@ function BlogPostPageContent({sidebar, children}) {
       {shouldShowNewsletter && (
         <NewsletterSignup
           variant="inline"
-          heading="Get new blog posts in your inbox"
-          description="If this piece was useful, subscribe for occasional notes on life, work, and everything in between."
+          heading="Stay in touch with Herbert"
+          description="Check out my latest adventures, projects, reflections, and ideas."
           source={`blog-post:${slug}`}
         />
       )}
