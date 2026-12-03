@@ -17,7 +17,7 @@ const PRIVACY_URL = 'https://buttondown.com/legal/privacy';
  */
 export default function NewsletterSignup({
   variant = 'inline',
-  heading = 'Get new blog posts in your inbox',
+  heading = 'Stay in touch with Herbert',
   description = 'Occasional notes on life, work, and everything in between. No spam; unsubscribe anytime.',
   source = 'blog',
   className,

@@ -35,7 +35,7 @@ function BlogListPageContent(props) {
     <BlogLayout sidebar={sidebar}>
       <NewsletterSignup
         variant="inline"
-        heading="Get new blog posts in your inbox"
+        heading="Stay in touch with Herbert"
         description="Occasional notes on life, work, and everything in between — the good, the bad, the curious."
         source="blog-index"
       />

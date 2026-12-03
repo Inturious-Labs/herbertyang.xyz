@@ -82,7 +82,7 @@ export default function Home() {
 
           <NewsletterSignup
             variant="compact"
-            heading="Get new blog posts by email"
+            heading="Stay in touch with Herbert"
             description="Occasional notes on life, work, and everything in between."
             source="home"
           />
