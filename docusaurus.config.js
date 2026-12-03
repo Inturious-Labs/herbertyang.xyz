@@ -223,11 +223,10 @@ const config = {
     ],
   ],
 
-  // Add custom scripts to handle gtag errors
+  // Load synchronously so window.gtag exists before the client bundle runs
   scripts: [
     {
       src: '/js/gtag-fix.js',
-      async: true,
     },
   ],
 
