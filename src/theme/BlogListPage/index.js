@@ -36,7 +36,7 @@ function BlogListPageContent(props) {
       <NewsletterSignup
         variant="inline"
         heading="Stay in touch with Herbert"
-        description="Occasional notes on life, work, and everything in between — the good, the bad, the curious."
+        description="Check out my latest adventures, projects, reflections, and ideas."
         source="blog-index"
       />
       <BlogPostItems items={items} />

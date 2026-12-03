@@ -259,7 +259,7 @@ import NewsletterSignup from '@site/src/components/NewsletterSignup';
   <NewsletterSignup
     variant="compact"
     heading="Stay in touch with Herbert"
-    description="Occasional notes by email. No spam; unsubscribe anytime."
+    description="Check out my latest adventures, projects, reflections, and ideas."
     source="about"
   />
 </div>

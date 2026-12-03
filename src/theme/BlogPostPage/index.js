@@ -89,7 +89,7 @@ function BlogPostPageContent({sidebar, children}) {
         <NewsletterSignup
           variant="inline"
           heading="Stay in touch with Herbert"
-          description="If this piece was useful, subscribe for occasional notes on life, work, and everything in between."
+          description="If this piece was useful, check out my latest adventures, projects, reflections, and ideas."
           source={`blog-post:${slug}`}
         />
       )}
