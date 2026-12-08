@@ -1,0 +1,24 @@
+{
+  "slug": "blog-once-upon-a-time",
+  "title": "武汉往事（Herbert Yang 2013年博客）",
+  "title_en": "Once upon a time in Wuhan (Herbert Yang blog, 2013)",
+  "date": "2013-05-19",
+  "outlet": "herbertyang.xyz blog",
+  "url": "https://herbertyang.xyz/blog/once-upon-a-time-in-wuhan/",
+  "type": "family_article",
+  "summary": "Herbert Yang 家族史文章，汇总陈树三百度百科、查阜西《幽兰》指法书通信、雅昌艺术网论坛熊敏学访谈、楚天金报两把传世古琴报道。文中陈树三生卒写作1900—1974（与现有站点1899—1975、百度百科1908—1974存在冲突），记录熊敏学1958年在武汉一中结识陈树三、雅集、文革中古琴被砸、1974年辞世，以及《歌颂新武汉》词谱手迹。",
+  "images": [
+    {
+      "file": "img/chentaiyi-poem.jpg",
+      "source_url": "existing blog/2013/2013-05-19-once-upon-a-time-in-wuhan/img/chentaiyi-poem.jpg",
+      "caption": "陈树三联/词谱相关图"
+    },
+    {
+      "file": "img/chenshusan-playing.jpg",
+      "source_url": "existing blog/2013/2013-05-19-once-upon-a-time-in-wuhan/img/chenshusan-playing.jpg",
+      "caption": "陈树三弹琴"
+    }
+  ],
+  "notes": "家族史文章；生卒年存在冲突。",
+  "local_path": "docs/about/03.chen-shu-san/archive/items/blog-once-upon-a-time"
+}

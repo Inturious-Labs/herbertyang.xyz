@@ -1,0 +1,47 @@
+{
+  "person": "杨寿山",
+  "archive": "docs/about/04.yang-shou-shan/archive",
+  "scope": "public media search + family records; no direct media coverage found",
+  "item_count": 3,
+  "items": [
+    {
+      "slug": "family-tree-record",
+      "title": "杨氏和陈氏家谱：杨寿山条目",
+      "title_en": "Yang and Chen family tree: Yang Shoushan",
+      "date": "现行站点页",
+      "outlet": "herbertyang.xyz /docs/about/01.family-tree/",
+      "url": "https://herbertyang.xyz/docs/about/01.family-tree/",
+      "type": "family_record",
+      "summary": "家谱页将杨寿山列为武汉汉口杨家 G-2 代，与杨焕英同代；G-1 代包括杨明忠、杨友运、杨鸿运。杨寿山是杨明忠之父、Herbert Yang 的祖父。",
+      "images": [],
+      "notes": "现有站点家谱页；无历史照片。",
+      "local_path": "docs/about/04.yang-shou-shan/archive/items/family-tree-record"
+    },
+    {
+      "slug": "oral-history-mention",
+      "title": "杨明忠口述中的父亲：三次武汉市劳动模范",
+      "title_en": "Yang Mingzhong oral history mention of his father",
+      "date": "访谈 2023-02；发表 2023-12-12",
+      "outlet": "武汉理工大学档案馆《百年理工·口述实录》",
+      "url": "http://arc.whut.edu.cn/content/xinwentongzhi/congyouxiuzouxiangzhuoyue-yangmingzhongjiaoshoufangtanlu",
+      "type": "family_record",
+      "summary": "杨明忠在档案馆访谈中说：“我父亲曾3次获评武汉市劳动模范，我还是党员，这在那个年代很少。” 这是目前可确认的杨寿山公开身份线索：武汉市劳动模范。访谈未直接写出父亲姓名，但家谱与父子关系对应杨寿山。",
+      "images": [],
+      "notes": "口述未点名；父子对应依据现有家谱页。",
+      "local_path": "docs/about/04.yang-shou-shan/archive/items/oral-history-mention"
+    },
+    {
+      "slug": "public-media-search-note",
+      "title": "公开报道检索记录：未发现杨寿山直接报道；需排除同名人物",
+      "title_en": "Public media search note: no direct coverage found; namesake disambiguation",
+      "date": "2026-12-08",
+      "outlet": "本档案检索记录",
+      "url": null,
+      "type": "research_note",
+      "summary": "对“杨寿山 武汉/汉口/劳动模范/工商/人大代表/政协委员/先进工作者”等组合进行公开检索，未发现直接报道杨寿山（杨明忠之父）的新闻、人物志条目或媒体文章。检索到的同名人物包括：全聚德创始人杨寿山（1822—1890，河北冀州）；解放军将领杨寿山（1919—1948，山西夏县）；教授级高级工程师杨寿山；以及曾任北京市副市长的杨寿山。以上均不应与本家族杨寿山混淆。",
+      "images": [],
+      "notes": "本条是检索结论，不是媒体原文。",
+      "local_path": "docs/about/04.yang-shou-shan/archive/items/public-media-search-note"
+    }
+  ]
+}

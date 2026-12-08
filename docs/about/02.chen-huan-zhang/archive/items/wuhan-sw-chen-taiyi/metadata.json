@@ -1,0 +1,29 @@
+{
+  "slug": "wuhan-sw-chen-taiyi",
+  "title": "必选上品道地药材，陈太乙精制鲜明饮片",
+  "title_en": "Chen Taiyi: premium herbs and refined slices",
+  "date": "2020-09-30",
+  "outlet": "武汉市商务局《武汉老字号》",
+  "url": "https://sw.wuhan.gov.cn/ztzl_26/swzt/gnmy/202009/t20200930_1459584.shtml",
+  "type": "brand_record",
+  "summary": "武汉市商务局《武汉老字号》有声版文章：陈太乙位于江汉区民权路113号；1922年洪湖新堤人陈焕章投资6000银元创办，注册所有人四子陈正权；1957年公私合营，制药部并入健民制药厂；1964年转为国营；1990年并入江汉区中药材公司；1992年扩建；2001年改制为武汉初开堂药业有限公司陈太乙药店及参茸分公司。",
+  "images": [
+    {
+      "file": "img/01.jpg",
+      "source_url": "https://sw.wuhan.gov.cn/material/picture/01.jpg",
+      "caption": "陈太乙相关图1"
+    },
+    {
+      "file": "img/02.jpg",
+      "source_url": "https://sw.wuhan.gov.cn/material/picture/02.jpg",
+      "caption": "陈太乙相关图2"
+    },
+    {
+      "file": "img/03.jpg",
+      "source_url": "https://sw.wuhan.gov.cn/material/picture/03.jpg",
+      "caption": "陈太乙相关图3"
+    }
+  ],
+  "notes": "图片为页面通用素材图，需人工核对是否与陈太乙正文对应。",
+  "local_path": "docs/about/02.chen-huan-zhang/archive/items/wuhan-sw-chen-taiyi"
+}

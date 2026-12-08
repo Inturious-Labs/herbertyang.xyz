@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-sina-agent-paper",
+  "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+  "title_en": "Sina repost of the viral 2001 multi-agent CAPP paper story",
+  "date": "2026-12-05",
+  "outlet": "新浪新闻（转载量子位/网易号）",
+  "url": "https://k.sina.cn/article_5952915720_162d24908067058dql.html",
+  "type": "media_report",
+  "summary": "新浪新闻转载量子位报道，内容与量子位一致：盛步云、杨明忠2001年CAPP多Agent论文被重新发现，讨论Agent能力、三种体系结构与五类Agent。",
+  "images": [
+    {
+      "file": "img/01-sina.jpg",
+      "source_url": "http://k.sinaimg.cn/n/spider20261205/497/w640h657/20261205/efd9-1e9edf3ebd92399ac59fd00039ec78a8.jpg/w700d1q75cms.jpg",
+      "caption": "论文相关图1"
+    },
+    {
+      "file": "img/02-sina.jpg",
+      "source_url": "http://k.sinaimg.cn/n/spider20261205/593/w640h753/20261205/2c04-e2fa2ca21fe23f3afcf4b75c9e08a266.jpg/w700d1q75cms.jpg",
+      "caption": "论文相关图2"
+    },
+    {
+      "file": "img/03-sina.jpg",
+      "source_url": "http://k.sinaimg.cn/n/spider20261205/647/w640h807/20261205/f483-420393d7402f1330d7e9f5b39846564b.jpg/w700d1q75cms.jpg",
+      "caption": "论文相关图3"
+    },
+    {
+      "file": "img/04-sina.jpg",
+      "source_url": "http://k.sinaimg.cn/n/spider20261205/404/w640h564/20261205/87f0-7ad2eb7f08ff0cd5f31fd874cb2842c5.jpg/w700d1q75cms.jpg",
+      "caption": "论文相关图4"
+    },
+    {
+      "file": "img/05-sina.jpg",
+      "source_url": "http://k.sinaimg.cn/n/spider20261205/311/w640h471/20261205/14a7-984b1adc9f46478c65167cc82fdac41a.jpg/w700d1q75cms.jpg",
+      "caption": "论文相关图5"
+    },
+    {
+      "file": "img/06-sina.jpg",
+      "source_url": "http://k.sinaimg.cn/n/spider20261205/334/w640h494/20261205/77d7-3e05020f7f0fe7573e072bd99e9d75f8.jpg/w700d1q75cms.jpg",
+      "caption": "论文相关图6"
+    },
+    {
+      "file": "img/07-sina.jpg",
+      "source_url": "http://k.sinaimg.cn/n/spider20261205/141/w640h301/20261205/cef0-090dd95e7686728e2d34ec0d26cf0a65.jpg/w700d1q75cms.jpg",
+      "caption": "论文相关图7"
+    },
+    {
+      "file": "img/08-sina.jpg",
+      "source_url": "http://k.sinaimg.cn/n/spider20261205/370/w640h530/20261205/f5a1-576b75dd1f2843c9a5f7cdac50513a8f.jpg/w700d1q75cms.jpg",
+      "caption": "论文相关图8"
+    },
+    {
+      "file": "img/09-sina.jpg",
+      "source_url": "http://k.sinaimg.cn/n/spider20261205/216/w640h376/20261205/f121-18bc7effc9d42a146f12aa823cdc0566.jpg/w700d1q75cms.jpg",
+      "caption": "论文相关图9"
+    }
+  ],
+  "notes": "新浪原页在部分网络环境下无法抓取；图片已直接下载。",
+  "local_path": "docs/about/05.yang-ming-zhong/archive/items/2026-12-sina-agent-paper"
+}
