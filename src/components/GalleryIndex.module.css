@@ -7,7 +7,7 @@
   width: 100%;
 }
 
-/* Hide sidebar for gallery page */
+/* Hide elements marked with the generic hidden utility */
 :global(.hidden) {
   display: none !important;
 }
@@ -22,20 +22,6 @@
   margin-right: -50vw;
   padding: 2rem;
   box-sizing: border-box;
-}
-
-/* Override Docusaurus docs layout */
-:global(.docs-wrapper .docRoot_UBD9) {
-  max-width: none !important;
-}
-
-:global(.docs-wrapper .docSidebarContainer_YfHR) {
-  display: none !important;
-}
-
-:global(.docs-wrapper .docMainContainer_TBSr) {
-  max-width: none !important;
-  margin-left: 0 !important;
 }
 
 .galleryIntro {

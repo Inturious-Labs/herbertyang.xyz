@@ -169,6 +169,7 @@ keywords: [Herbert Yang, blog, photography, cookbook, Stanford, Sloan Fellow, Si
   }
 `}</style>
 
+import AboutFamilyNav from '@site/src/components/AboutFamilyNav';
 import LangToggle from '@site/src/components/LangToggle';
 import NewsletterSignup from '@site/src/components/NewsletterSignup';
 
@@ -182,6 +183,8 @@ import NewsletterSignup from '@site/src/components/NewsletterSignup';
   <div className="bcard-lang-en">
     <div className="bcard-title">Founder, <a href="https://inturious.com?utm_source=businesscard&utm_medium=social&utm_campaign=hyx_about">Inturious Labs</a></div>
     <div className="bcard-tagline">Writer, Developer, Investor in AI + Web3</div>
+
+    <AboutFamilyNav lang="en" />
 
     <div className="bcard-prev">
       <div className="bcard-prev-label">Previously</div>
@@ -214,6 +217,8 @@ import NewsletterSignup from '@site/src/components/NewsletterSignup';
   <div className="bcard-lang-cn">
     <div className="bcard-title">创始人, <a href="https://inturious.com?utm_source=businesscard&utm_medium=social&utm_campaign=hyx_about">Inturious Labs</a></div>
     <div className="bcard-tagline">作者，开发者，投资人，AI + Web3</div>
+
+    <AboutFamilyNav lang="cn" />
 
     <div className="bcard-prev">
       <div className="bcard-prev-label">此前</div>
