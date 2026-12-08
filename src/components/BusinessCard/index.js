@@ -1,6 +1,5 @@
 import React from 'react';
 
-import AboutFamilyNav from '@site/src/components/AboutFamilyNav';
 import LangToggle from '@site/src/components/LangToggle';
 import NewsletterSignup from '@site/src/components/NewsletterSignup';
 
@@ -175,8 +174,6 @@ export default function BusinessCard({newsletterSource = 'home'}) {
           <div className="bcard-title">Founder, <a href="https://inturious.com?utm_source=businesscard&utm_medium=social&utm_campaign=hyx_about">Inturious Labs</a></div>
           <div className="bcard-tagline">Writer, Developer, Investor in AI + Web3</div>
 
-          <AboutFamilyNav lang="en" />
-
           <div className="bcard-prev">
             <div className="bcard-prev-label">Previously</div>
             GM of Asia, <a href="https://dfinity.org">DFINITY Foundation</a><br/>
@@ -208,8 +205,6 @@ export default function BusinessCard({newsletterSource = 'home'}) {
         <div className="bcard-lang-cn">
           <div className="bcard-title">创始人, <a href="https://inturious.com?utm_source=businesscard&utm_medium=social&utm_campaign=hyx_about">Inturious Labs</a></div>
           <div className="bcard-tagline">作者，开发者，投资人，AI + Web3</div>
-
-          <AboutFamilyNav lang="cn" />
 
           <div className="bcard-prev">
             <div className="bcard-prev-label">此前</div>
