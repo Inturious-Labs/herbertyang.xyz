@@ -8,7 +8,7 @@ keywords: [Herbert Yang, professional profile, resume, experience, Stanford, Slo
 
 ## Profile
 
-Founder, Inturious Labs
+Founder, [Inturious Labs](https://inturious.com?utm_source=resume&utm_medium=web&utm_campaign=hy_about)
 
 - Linkedin: https://www.linkedin.com/in/herbertyang/
 - Twitter: https://twitter.com/herbertyang
@@ -16,11 +16,11 @@ Founder, Inturious Labs
 
 ## English Bio
 
-Herbert Yang is a classically trained finance executive who also ships production code. He operates at the intersection of institutional finance, enterprise technology, and digital assets, with 25+ years of cross-border experience across the US, China, Singapore, Japan, and Europe. He is currently the founder of Inturious Labs, an AI-native development studio. Previously he was General Manager of Asia at DFINITY Foundation (creator of the Internet Computer Protocol, a layer-one blockchain), and before that Head of Startup & VC at AWS Greater China. Earlier in his career he served as CFO and CEO across Chinese TMT ventures (China Mobile's 12580 service, Zhang Yimou's Impression Series, Century Innovative Technology), was an early director at PE firm [Yunfeng Capital](https://www.yfc.cn), and was a finance executive and Corporate Auditor at GE.
+Herbert Yang is a classically trained finance executive who also ships production code. He operates at the intersection of institutional finance, enterprise technology, and digital assets, with 25+ years of cross-border experience across the US, China, Singapore, Japan, and Europe. He is currently the founder of [Inturious Labs](https://inturious.com?utm_source=resume&utm_medium=web&utm_campaign=hy_about), an AI-native development studio. Previously he was General Manager of Asia at DFINITY Foundation (creator of the Internet Computer Protocol, a layer-one blockchain), and before that Head of Startup & VC at AWS Greater China. Earlier in his career he served as CFO and CEO across Chinese TMT ventures (China Mobile's 12580 service, Zhang Yimou's Impression Series, Century Innovative Technology), was an early director at PE firm [Yunfeng Capital](https://www.yfc.cn), and was a finance executive and Corporate Auditor at GE.
 
 ## Chinese Bio
 
-Herbert Yang，从传统金融一路走到AI与区块链前沿，既懂资本也写代码。25+年横跨中美的职业生涯覆盖机构金融、企业科技、数字资产三大领域。Herbert目前是AI开发工作室 Inturious Labs 的创始人。此前任 DFINITY 亚太和全球社区的总经理，负责构建互联网计算机 (Internet Computer) 的开发者生态系统并孵化Web3.0 区块链公司，加入 DFINITY 以前，Herbert领导云计算平台 AWS 大中华区 Startup 部门，在中港台搭建互联网初创企业生态体系，跟 VC/PE，加速器/孵化器合作，发掘助力未来的独角兽。Herbert 还曾担任中移动 "12580" 以及张艺谋"印象系列"的 CFO，香港鹰君集团旗下教育动画 IP "宝狄"系列的 CEO，硅谷服装大数据公司 Linkqlo 和移动社交网站北京群熠创想的创始人，以及云锋基金的董事。在转向创投圈以前，Herbert 在通用电气金融集团（GE Capital）旗下的亚洲，欧洲，美国部门负责数字化创新，财务分析和重建管理。Herbert 毕业于新加坡国立大学和斯坦福商学院。
+Herbert Yang，从传统金融一路走到AI与区块链前沿，既懂资本也写代码。25+年横跨中美的职业生涯覆盖机构金融、企业科技、数字资产三大领域。Herbert目前是AI开发工作室 [Inturious Labs](https://inturious.com?utm_source=resume&utm_medium=web&utm_campaign=hy_about) 的创始人。此前任 DFINITY 亚太和全球社区的总经理，负责构建互联网计算机 (Internet Computer) 的开发者生态系统并孵化Web3.0 区块链公司，加入 DFINITY 以前，Herbert领导云计算平台 AWS 大中华区 Startup 部门，在中港台搭建互联网初创企业生态体系，跟 VC/PE，加速器/孵化器合作，发掘助力未来的独角兽。Herbert 还曾担任中移动 "12580" 以及张艺谋"印象系列"的 CFO，香港鹰君集团旗下教育动画 IP "宝狄"系列的 CEO，硅谷服装大数据公司 Linkqlo 和移动社交网站北京群熠创想的创始人，以及云锋基金的董事。在转向创投圈以前，Herbert 在通用电气金融集团（GE Capital）旗下的亚洲，欧洲，美国部门负责数字化创新，财务分析和重建管理。Herbert 毕业于新加坡国立大学和斯坦福商学院。
 
 ## Professional Summary
 
