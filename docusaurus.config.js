@@ -125,8 +125,7 @@ const config = {
           //   label: 'Cover Songs',
           // },
           {
-            type: 'docSidebar',
-            sidebarId: 'cookbookSidebar',
+            to: '/docs/cookbook/',
             position: 'left',
             label: 'Cook Book',
           },
