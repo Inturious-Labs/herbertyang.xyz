@@ -24,6 +24,10 @@ G0:
 
 G+1:
 - 杨*Z(Brandon)
+- Megan Yang（杨丹青）
+- Hannah Yang（杨楚翰）
+
+Megan Yang（杨丹青）与 Hannah Yang（杨楚翰）是 Steve Yang（杨青）与 Iris Chu 的女儿，Brandon 的堂姐妹；按你的要求不在 Mermaid 树中展开。
 
 ```mermaid
 flowchart LR
@@ -73,10 +77,10 @@ G-2:
 - 陈业勉
 
 G-1:
-- 陈宏愚
 - 陈宏冰
+- 陈宏愚
 - [陈宏薇](../chen-hong-wei/)
-- 陈弘怡
+- 陈宏怡
 
 G0:
 - 杨*Q
@@ -112,11 +116,11 @@ G-3 --> G-2-F8((陈业慧))
 
 %% Generation -1 %%
 
-G-2 --> G-1-M1(陈宏愚) --> G-1A(G-1A)
 G-2 --> G-1-F2((陈宏冰))
+G-2 --> G-1-M1(陈宏愚) --> G-1A(G-1A)
 G-1-M0(杨明忠) --> G-1
 G-2 --> G-1-F3((陈宏薇)) --- G-1(G-1)
-G-2 --> G-1-F4((陈弘怡)) --> G-1B(G-1B)
+G-2 --> G-1-F4((陈宏怡)) --> G-1B(G-1B)
 
 %% Generation 0 %%
 
