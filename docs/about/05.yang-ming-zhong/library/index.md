@@ -6,7 +6,7 @@ keywords: [杨明忠, 武汉理工大学, 机械工程, 摩擦学, CAD/CAM, CAPP
 
 # 杨明忠文库
 
-本页为杨明忠教授的公开文库，收录其著作、论文与公开媒体报道。文库仅汇编公开资料；内部研究档案不在生产站点发布。
+本页为杨明忠教授的公开文库，收录其著作、论文与公开媒体报道。
 
 ## 著作
 
@@ -22,17 +22,22 @@ keywords: [杨明忠, 武汉理工大学, 机械工程, 摩擦学, CAD/CAM, CAPP
 | 论文 | 发表信息 | 说明 |
 |---|---|---|
 | 《基于多Agent技术的CAPP系统体系结构的研究》 | 《中国机械工程》第12卷第2期，2001年2月；盛步云、杨明忠；收稿1999-11-10 | 提出面向拟实制造CAPP的多Agent体系结构；讨论上下级、对等、分层三种结构与产品、协调、资源、执行、用户五类Agent |
-| 1980年《Wear》首篇论文 | 《Wear》1980年第一期第一篇；署名“武汉工学院杨明忠，中国” | 杨明忠口述称该文挑战美国制定的国际标准，轰动教育部与中国学术界 |
+| 《The importance of the structure of mating materials in the LFW-1 friction and wear test machine》 | Wear, 1982, vol.82 issue 1, pp.1-11；DOI 10.1016/0043-1648(82)90122-3；Crossref 作者 Yang Mingzhong | Crossref 书目记录。武汉理工大学档案馆访谈回忆称1980年《Wear》第一期第一篇；年份与 Crossref 书目记录存在差异，需核对。 |
+| 《Application of Ferrography in Condition Monitoring and Fault Diagnosis of Automobile Mechanical Elements》 | SAE Technical Paper Series，1988-08-01；DOI 10.4271/881192；Crossref 作者 Mingzhong Yang | 汽车机械元件铁谱监测与故障诊断 |
+| 《Diagnostic model for mechanical wear state based on fuzzy neural network and its application》 | SPIE Proceedings / International Conference on Intelligent Manufacturing，1995-08-28；DOI 10.1117/12.217538；Hua Liang、Mingzhong Yang | 机械磨损状态的模糊神经网络诊断模型 |
+| 《基于MEMS技术的微型传感器》 | 《仪表技术与传感器》2005年第9期，4-5页；李学东、余志伟、杨明忠 | CNKI 引用记录；同名作者身份需核对是否为同一杨明忠 |
 
-## 公开报道与大学资料
+注：现有简介称杨明忠在《Wear》等学术刊物发表论文186篇，SCI收录10篇、EI收录19篇、ISTP收录15篇。公开数据库未提供186篇的完整清单；上表为公开可确认的主要条目。
+
+## 公开报道
 
 | 资料 | 来源 | 说明 |
 |---|---|---|
 | 杨明忠教授访谈录 | 武汉理工大学档案馆《百年理工·口述实录》 | 回顾求学、邯峰安电业局、武汉工学院任教、黄文治助手、破格教授与博士点、意大利/美国访学、1980年《Wear》论文、机电工程学院院长任期、指导学生樊建春与梁华 |
 | 黄文治传记 | 武汉理工大学档案馆/新闻经纬 | 记载杨明忠为黄文治科研助手与摩擦学学科接班人；附首届机械学博士生樊建春与黄文治、杨明忠合影 |
-| 梁华出任华为董事长报道 | 湖北日报（武汉理工大学新闻经纬转载） | 梁华为上世纪90年代末武汉汽车工业大学机电工程学院全日制博士；与杨明忠口述“第二个招的学生是梁华”互相印证 |
+| 梁华出任华为董事长报道 | 湖北日报（武汉理工大学新闻经纬转载） | 梁华为上世纪90年代末武汉汽车工业大学机电工程学院全日制博士，后任华为董事长 |
 | 吴高潮校友报道 | 武汉理工大学新闻经纬 | 吴高潮本硕博全程培养，硕士在机电工程学院机械学专业，后任厦门钨业总裁 |
-| 2026年CAPP多Agent论文重新发现报道 | 量子位、新浪新闻、80AJ、CCTest、X、V2EX、NodeSeek、AI Club | 2026年11—12月重新发现并讨论2001年论文，称其早于当今AI Agent热潮约25年 |
+| 武汉理工大学官方网站 | https://www.whut.edu.cn/ | 学校官网 |
 
 ## 校名沿革
 
