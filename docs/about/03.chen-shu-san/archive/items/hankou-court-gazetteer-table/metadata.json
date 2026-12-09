@@ -1,0 +1,29 @@
+{
+  "slug": "hankou-court-gazetteer-table",
+  "title": "武汉市志·政法志：汉口地方法院主官名录与刑事庭编制",
+  "title_en": "Wuhan Gazetteer: Hankou court heads and criminal division staffing",
+  "date": "《武汉市志·政法志》1993年出版；记述1840—1985年",
+  "outlet": "武汉地方志编纂委员会《武汉市志·政法志》",
+  "url": "http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1071/category_id/409646.html",
+  "type": "gazetteer",
+  "summary": "武汉市志·政法志记载汉口地方法院沿革与人事编制：1927年汉口市法院审检人员16人，刑庭庭长1人；1936年汉口地方法院62人，刑事一庭庭长1人、刑事二庭庭长1人；1945年后汉口地方法院97人，设推事兼院长、推事兼庭长等；1947年特种刑事案件指定刑庭庭长和专门推事承办。附表77为汉口审判厅、法院主官名录（院长），表78武昌、表79汉阳；表中未列陈振纲/陈正纲，说明刑庭庭长名录需查档案或后续志书。",
+  "images": [
+    {
+      "file": "img/table77-hankou-court-heads.jpg",
+      "source_url": "https://whfzg.org.cn/upload/bookimg/1071/OEBPS/Images/300_01.jpg",
+      "caption": "表77 汉口审判厅、法院主官名录"
+    },
+    {
+      "file": "img/table78-wuchang-court-heads.jpg",
+      "source_url": "https://whfzg.org.cn/upload/bookimg/1071/OEBPS/Images/301_01.jpg",
+      "caption": "表78 武昌审判厅、法院主官名录"
+    },
+    {
+      "file": "img/table79-hanyang-court-heads.jpg",
+      "source_url": "https://whfzg.org.cn/upload/bookimg/1071/OEBPS/Images/301_02.jpg",
+      "caption": "表79 汉阳地方法院主官名录"
+    }
+  ],
+  "notes": "地方志附表图片已下载；表中未列陈振纲，不能据此确认其刑庭庭长任期，但提供了汉口地方法院刑庭编制与院长名录的制度背景。",
+  "local_path": "docs/about/03.chen-shu-san/archive/items/hankou-court-gazetteer-table"
+}
