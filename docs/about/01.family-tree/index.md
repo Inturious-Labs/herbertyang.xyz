@@ -19,8 +19,8 @@ G-1:
 - 杨鸿运
 
 G0:
-- 杨青(Steve)
-- 杨昆(Herbert)
+- 杨青（Steve）
+- 杨昆（Herbert）
 
 G+1:
 - Megan Yang（杨丹青）
@@ -81,8 +81,8 @@ G-1:
 - 陈宏怡
 
 G0:
-- 杨青(Steve)
-- 杨昆(Herbert)
+- 杨青（Steve）
+- 杨昆（Herbert）
 
 G+1:
 - Brandon Yang（杨忱智）
