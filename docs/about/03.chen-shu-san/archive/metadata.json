@@ -1,0 +1,417 @@
+{
+  "person": "陈树三",
+  "archive": "docs/about/03.chen-shu-san/archive",
+  "scope": "guqin history, family pharmacy, oral histories, media reports, 1956 recording survey",
+  "item_count": 16,
+  "items": [
+    {
+      "slug": "1953-char-fuxi",
+      "title": "查阜西先生文选（三）：怎样克服古琴谱的缺点",
+      "title_en": "Char Fuxi on overcoming the shortcomings of guqin notation",
+      "date": "1953（《人民音乐》1953年）",
+      "outlet": "查阜西 / 《人民音乐》",
+      "url": "https://www.sohu.com/a/451925659_723051",
+      "type": "media_report",
+      "summary": "查阜西1953年文章，批评古琴谱缺点并讨论改革。文中明确提到“汉口古琴家陈树三先生在本月里创作出一种‘三线七弦琴简谱’”，并引用陈树三信中关于统一琴谱、用五线谱记谱使“天下一律”的意见。",
+      "images": [
+        {
+          "file": "img/guqinpu.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/1953/img/guqinpu.jpeg",
+          "caption": "古琴谱相关图"
+        }
+      ],
+      "notes": "现有站点页 1953；图片沿用现有页。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/1953-char-fuxi"
+    },
+    {
+      "slug": "2012-two-guqins",
+      "title": "两把传世古琴 两段知音缘",
+      "title_en": "Two heirloom guqins, two bonds of musical affinity",
+      "date": "2012-05-25",
+      "outlet": "荆楚网 / 楚天金报",
+      "url": "https://www.workercn.cn/358/201610/13/161013144935693.shtml",
+      "type": "media_report",
+      "summary": "报道陈树三弟子金德华家中两把传世古琴：明代宁王朱权曾使用的“曲仙”（文革时摔断）与“松风水月”；金德华17岁入陈树三家学琴，陈树三带过20个学生，只有金德华与刘庆义坚持下来；陈树三收徒、赠琴不收钱，文革时为保琴曾下跪“留琴”。",
+      "images": [
+        {
+          "file": "img/guqin1.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2012-05-25/img/guqin1.jpeg",
+          "caption": "传世古琴图"
+        }
+      ],
+      "notes": "现有站点页 2012-05-25；图片沿用现有页。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/2012-two-guqins"
+    },
+    {
+      "slug": "2016-liu-qingyi",
+      "title": "刘庆义：与古琴结缘半个世纪",
+      "title_en": "Liu Qingyi: half a century with the guqin",
+      "date": "2016-10-13",
+      "outlet": "工人日报 / workercn.cn（记者王娟）",
+      "url": "https://www.workercn.cn/358/201610/13/161013144935693.shtml",
+      "type": "media_report",
+      "summary": "刘庆义口述：初中在武汉市第五中学民乐队学古筝，后被老师推荐跟随陈树三学古琴。陈树三是武汉老字号“陈太乙”第二代传人、著名古琴家，独创“三线谱”。陈树三对学生要求每天练琴、上课守时；文革中雅集停止、古琴险被砸，陈树三与学生偷偷练琴；刘庆义下乡黄梅时，陈树三赠清朝光绪年间古琴“爽籁”。",
+      "images": [],
+      "notes": "现有站点页 2016-10-13；页面附 PDF liuqingyi.pdf 已复制到本目录。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/2016-liu-qingyi"
+    },
+    {
+      "slug": "2018-119th-anniversary",
+      "title": "纪念武汉琴家陈树三先生诞辰119周年活动",
+      "title_en": "Commemorating Chen Shusan's 119th birthday",
+      "date": "2018-03-20（活动 2018-03-31）",
+      "outlet": "武汉琴台古琴文化艺术研究会",
+      "url": "https://mp.weixin.qq.com/s/LVUeYd4r0QDgrpUftaoIAA",
+      "type": "media_report",
+      "summary": "武汉琴台古琴文化艺术研究会纪念陈树三诞辰119周年学术座谈会通知。陈树三（1899—1975）生平：湖北省文史馆馆员、省政府参事室参事、省政协二届委员/三届常委/四届副主席、全国政协三、四、五届委员、民革中央委员、省民革副主任；陈太乙第二代传人、著名法官、古琴家；古琴师承张宝亭、赵正义；自创“三线谱”，查阜西曾专程来汉切磋。活动邀请弟子金德华、刘庆义介绍生平与艺术成就，研讨三线谱，展示明、清老琴。",
+      "images": [
+        {
+          "file": "img/jinian1.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2018-03-20/img/jinian1.jpeg",
+          "caption": "陈树三先生抚琴"
+        },
+        {
+          "file": "img/jinian2.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2018-03-20/img/jinian2.jpeg",
+          "caption": "陈树三先生书法"
+        },
+        {
+          "file": "img/jinian3.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2018-03-20/img/jinian3.jpeg",
+          "caption": "陈树三先生书法"
+        }
+      ],
+      "notes": "现有站点页 2018-03-20；jinian.pdf 已复制到本目录。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/2018-119th-anniversary"
+    },
+    {
+      "slug": "2020-intangible-heritage",
+      "title": "琴音袅袅起 请君倾耳听——将本地非遗融入高校课堂",
+      "title_en": "Guqin intangible heritage enters university classroom",
+      "date": "2020-10-28",
+      "outlet": "武汉传媒学院艺术与传媒学院（通讯员刘玥含）",
+      "url": "https://am.whxy.edu.cn/info/1032/1503.htm",
+      "type": "media_report",
+      "summary": "武汉传媒学院“非遗”纪录片拍摄小组赴马鞍山森林公园恬逸园古琴文化研究所、非遗东湖研究室学习拍摄。刘庆义师承陈树三；文中再次介绍陈树三为陈太乙第二代传人、独创三线谱、赠刘庆义清朝光绪古琴“爽籁”，并记录古琴文化研究所陈思中、谭润芳的教学与琴社活动。",
+      "images": [
+        {
+          "file": "img/shijian1.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2020-10-28/img/shijian1.jpeg",
+          "caption": "实践合影"
+        },
+        {
+          "file": "img/shijian2.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2020-10-28/img/shijian2.jpeg",
+          "caption": "纪录片拍摄"
+        },
+        {
+          "file": "img/shijian3.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2020-10-28/img/shijian3.jpeg",
+          "caption": "刘庆义讲解三线谱"
+        },
+        {
+          "file": "img/shijian4.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2020-10-28/img/shijian4.jpeg",
+          "caption": "陈思中介绍古琴文化"
+        },
+        {
+          "file": "img/shijian5.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2020-10-28/img/shijian5.jpeg",
+          "caption": "陈思中展示古琴演奏"
+        },
+        {
+          "file": "img/shijian6.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2020-10-28/img/shijian6.jpeg",
+          "caption": "谭润芳讲解结构与指法"
+        },
+        {
+          "file": "img/shijian7.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2020-10-28/img/shijian7.jpeg",
+          "caption": "谭润芳、刘庆义、陈思中"
+        },
+        {
+          "file": "img/shijian8.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2020-10-28/img/shijian8.jpeg",
+          "caption": "东湖恺元堂古琴社"
+        },
+        {
+          "file": "img/shijian9.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2020-10-28/img/shijian9.jpeg",
+          "caption": "琴社教学教材"
+        }
+      ],
+      "notes": "现有站点页 2020-10-28；图片沿用现有页。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/2020-intangible-heritage"
+    },
+    {
+      "slug": "2023-zhang-wupo",
+      "title": "民国期间的大诈骗案，首领居然是个女文盲！",
+      "title_en": "The Zhang Wupo fraud case in Republican Wuhan",
+      "date": "2023-05-30",
+      "outlet": "百家号（原文链接）",
+      "url": "https://baijiahao.baidu.com/s?id=1767231867335122056&wfr=spider&for=pc",
+      "type": "media_report",
+      "summary": "1946年武汉“张五婆大骗案”纪实。文中汉口法院刑庭庭长陈振纲担任审判长、宣读判决书；结合网易《“双钉血案”》报道“陈振纲本是陈太乙药铺老板”，可确认陈振纲即陈树三（原名陈正纲），其曾任汉口地方法院刑庭庭长。",
+      "images": [
+        {
+          "file": "img/zhangwupo1.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2023-05-30/img/zhangwupo1.jpeg",
+          "caption": "张五婆案图1"
+        },
+        {
+          "file": "img/zhangwupo2.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2023-05-30/img/zhangwupo2.jpeg",
+          "caption": "张五婆案图2"
+        },
+        {
+          "file": "img/zhangwupo3.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2023-05-30/img/zhangwupo3.jpeg",
+          "caption": "张五婆案图3"
+        },
+        {
+          "file": "img/zhangwupo4.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2023-05-30/img/zhangwupo4.jpeg",
+          "caption": "张五婆案图4"
+        },
+        {
+          "file": "img/zhangwupo5.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2023-05-30/img/zhangwupo5.jpeg",
+          "caption": "张五婆案图5"
+        },
+        {
+          "file": "img/zhangwupo6.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2023-05-30/img/zhangwupo6.jpeg",
+          "caption": "张五婆案图6"
+        },
+        {
+          "file": "img/zhangwupo7.jpeg",
+          "source_url": "existing docs/about/03.chen-shu-san/2023-05-30/img/zhangwupo7.jpeg",
+          "caption": "张五婆案图7"
+        }
+      ],
+      "notes": "关系已确认：陈振纲=陈树三（原名陈正纲），汉口地方法院刑庭庭长兼陈太乙药铺老板；网易《“双钉血案”》报道提供直接身份证据。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/2023-zhang-wupo"
+    },
+    {
+      "slug": "2023-oral-history",
+      "title": "武汉古琴研究会“楚地琴家琴人口述实录”访谈工作正式启动",
+      "title_en": "Oral history project for Chu-region guqin masters",
+      "date": "2023-07-20（访谈 2023-07-19）",
+      "outlet": "武汉琴台古琴文化艺术研究会",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5Nzc0MDA4NQ==&mid=2247495869&idx=1&sn=74a39d68b9080486f6ac6716418e4d5d",
+      "type": "media_report",
+      "summary": "研究会“楚地琴家琴人口述实录”启动，第一期以陈树三古琴传承为主线，采访其弟子金德华。文中介绍陈树三生平、陈太乙第二代传人身份、三线谱贡献、查阜西来汉切磋；金德华讲述习琴经历、恩师生平与武汉古琴事业发展。",
+      "images": [
+        {
+          "file": "img/fangtan-1.jpg",
+          "source_url": "existing docs/about/03.chen-shu-san/2023-07-20/img/fangtan-1.jpg",
+          "caption": "访谈现场1"
+        },
+        {
+          "file": "img/fangtan-2.jpg",
+          "source_url": "existing docs/about/03.chen-shu-san/2023-07-20/img/fangtan-2.jpg",
+          "caption": "访谈现场2"
+        },
+        {
+          "file": "img/fangtan-3.jpg",
+          "source_url": "existing docs/about/03.chen-shu-san/2023-07-20/img/fangtan-3.jpg",
+          "caption": "访谈现场3"
+        },
+        {
+          "file": "img/fangtan-4.jpg",
+          "source_url": "existing docs/about/03.chen-shu-san/2023-07-20/img/fangtan-4.jpg",
+          "caption": "访谈现场4"
+        },
+        {
+          "file": "img/fangtan-5.jpg",
+          "source_url": "existing docs/about/03.chen-shu-san/2023-07-20/img/fangtan-5.jpg",
+          "caption": "访谈现场5"
+        },
+        {
+          "file": "img/fangtan-6.jpg",
+          "source_url": "existing docs/about/03.chen-shu-san/2023-07-20/img/fangtan-6.jpg",
+          "caption": "访谈现场6"
+        }
+      ],
+      "notes": "现有站点页 2023-07-20；图片沿用现有页。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/2023-oral-history"
+    },
+    {
+      "slug": "huain-guqin-reform",
+      "title": "20世纪上半叶的古琴改良",
+      "title_en": "Guqin reform in the first half of the 20th century",
+      "date": "2023-12-19（华音网）",
+      "outlet": "华音网（作者林晨，中国艺术研究院副研究员）",
+      "url": "https://www.huain.com/article/guqin/2023/1219/2437.html",
+      "type": "academic_article",
+      "summary": "学术文章讨论20世纪上半叶古琴改良与琴谱改革。文中明确：武汉的陈树三提出“三线谱”方案——利用三线的“线”与“间”表示弦序，以简谱表示音高，以五线谱的符杆、符尾表示节奏并加琴指法符号；并引陈树三给查阜西的信，说明其统一琴谱、使“天下一律”的主张。",
+      "images": [],
+      "notes": "学术论文，无本地图片。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/huain-guqin-reform"
+    },
+    {
+      "slug": "douban-guqin-volume",
+      "title": "中国音乐大全 - 古琴卷 [8CD]：1956年全国琴人调查名录",
+      "title_en": "1956 national guqin players survey list",
+      "date": "1956年调查；豆瓣笔记发布年代未确认",
+      "outlet": "豆瓣笔记 / 1956年中央民研所全国琴人调查及录音全编",
+      "url": "https://site.douban.com/125823/widget/notes/4885711/note/171035545/",
+      "type": "archive_record",
+      "summary": "1956年中央民研所全国琴人调查名录的武汉部分：陈树三，号菊禅，男，56岁，籍贯武昌，师承张宝亭、赵义正，通讯处大董家巷25号；录音曲目：沁园春、心经、白雪、黄水谣、搔首问天；未录曲目包括高山、岳阳三醉、阳关、渔樵、石上流泉、秋江、潇湘、渔歌、醉渔、平沙、梧叶舞秋风、秋鸿、忆故人、幽兰、广陵散、胡笳等。",
+      "images": [],
+      "notes": "名录提供1956年录音档案线索；无本地图片。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/douban-guqin-volume"
+    },
+    {
+      "slug": "blog-once-upon-a-time",
+      "title": "武汉往事（Herbert Yang 2013年博客）",
+      "title_en": "Once upon a time in Wuhan (Herbert Yang blog, 2013)",
+      "date": "2013-05-19",
+      "outlet": "herbertyang.xyz blog",
+      "url": "https://herbertyang.xyz/blog/once-upon-a-time-in-wuhan/",
+      "type": "family_article",
+      "summary": "Herbert Yang 家族史文章，汇总陈树三百度百科、查阜西《幽兰》指法书通信、雅昌艺术网论坛熊敏学访谈、楚天金报两把传世古琴报道。文中陈树三生卒写作1900—1974（与现有站点1899—1975、百度百科1908—1974存在冲突），记录熊敏学1958年在武汉一中结识陈树三、雅集、文革中古琴被砸、1974年辞世，以及《歌颂新武汉》词谱手迹。",
+      "images": [
+        {
+          "file": "img/chentaiyi-poem.jpg",
+          "source_url": "existing blog/2013/2013-05-19-once-upon-a-time-in-wuhan/img/chentaiyi-poem.jpg",
+          "caption": "陈树三联/词谱相关图"
+        },
+        {
+          "file": "img/chenshusan-playing.jpg",
+          "source_url": "existing blog/2013/2013-05-19-once-upon-a-time-in-wuhan/img/chenshusan-playing.jpg",
+          "caption": "陈树三弹琴"
+        }
+      ],
+      "notes": "家族史文章；生卒年存在冲突。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/blog-once-upon-a-time"
+    },
+    {
+      "slug": "chinanews-old-pharmacy",
+      "title": "网友开设网上博物馆 回放老药店老码头繁华细节",
+      "title_en": "Online museum recalls old Hankou pharmacies",
+      "date": "2012-02-22",
+      "outlet": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2012/02-22/3687620.shtml",
+      "type": "media_report",
+      "summary": "中新网报道网上博物馆展示清末汉口仁济医院、陈太乙药店药罐等实物照片；文中提及陈太乙1922年创办等沿革。与陈树三作为陈太乙第二代传人的家族背景相关。",
+      "images": [
+        {
+          "file": "img/01.jpg",
+          "source_url": "http://www.chinanews.com/cr/2012/0222/3214724153.jpg",
+          "caption": "清末汉口仁济医院"
+        },
+        {
+          "file": "img/02.jpg",
+          "source_url": "http://www.chinanews.com/cr/2012/0222/1682326587.jpg",
+          "caption": "陈太乙药店的药罐"
+        }
+      ],
+      "notes": "正文抓取编码异常；图片已下载。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/chinanews-old-pharmacy"
+    },
+    {
+      "slug": "baike-chen-shusan",
+      "title": "百度百科：陈树三条目（博客引文）",
+      "title_en": "Baidu Baike entry for Chen Shusan",
+      "date": "条目持续更新；博客引用 2013",
+      "outlet": "百度百科",
+      "url": "http://baike.baidu.com/view/4955891.htm",
+      "type": "encyclopedia",
+      "summary": "博客引用的百度百科条目称陈树三（1908—1974），湖北省文史馆馆员、省政府参事室参事、省政协二届委员/三届常委/四届副主席、全国政协三、四、五届委员、民革中央委员、省民革副主任；陈太乙第二代传人、古琴家、琴棋书画无所不通；自创三线谱，查阜西曾专程来汉切磋。",
+      "images": [],
+      "notes": "生卒年与现有站点 1899—1975、博客 1900—1974 冲突。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/baike-chen-shusan"
+    },
+    {
+      "slug": "portrait",
+      "title": "陈树三肖像（现有站点图）",
+      "title_en": "Portrait of Chen Shusan",
+      "date": "不详",
+      "outlet": "herbertyang.xyz 现有站点",
+      "url": "https://herbertyang.xyz/docs/about/chen-shu-san/",
+      "type": "image_record",
+      "summary": "现有陈树三页面的肖像图，用于人物档案与后续网页素材。",
+      "images": [
+        {
+          "file": "img/chen-shu-san.jpg",
+          "source_url": "existing docs/about/03.chen-shu-san/img/chen-shu-san.jpg",
+          "caption": "陈树三肖像"
+        }
+      ],
+      "notes": "现有站点图。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/portrait"
+    },
+    {
+      "slug": "1947-shuangding-blood-case",
+      "title": "“双钉血案”：富二代为财杀人，被列入汉口十大奇案之一",
+      "title_en": "The Double Nail Blood Case: a Hankou murder case of 1947",
+      "date": "事件 1947-11；文章 2021-04-26",
+      "outlet": "网易订阅/手机网易网（作者五十弦子；节选自《近代中国大案纪实》）",
+      "url": "https://m.163.com/dy/article/G8GUOEPQ05521YWH.html",
+      "type": "media_report",
+      "summary": "1947年汉口“双钉血案”纪实。文中明确记载：“汉口地方法院刑庭庭长陈振纲，本是陈太乙药铺老板，与刘家刘有余堂药铺有同业之谊。此次经疏通以后，陈振纲出面，由汉口地方法院发出公函至汉口市警察局提审此案。”陈振纲接受采访时称，刘佑方犯案属刑事杀人案件，应由法院审判。这条报道直接确认陈振纲（陈树三原名陈正纲）既是陈太乙药铺老板，也是汉口地方法院刑庭庭长。",
+      "images": [
+        {
+          "file": "img/01-case-scene.jpg",
+          "source_url": "http://dingyue.ws.126.net/2021/0426/4ccfb911j00qs5ogu000ud000dw008hp.jpg",
+          "caption": "双钉血案报道配图1"
+        },
+        {
+          "file": "img/02-liu-youfang.jpg",
+          "source_url": "http://dingyue.ws.126.net/2021/0426/6e709f8aj00qs5ohf001id000i200cvp.jpg",
+          "caption": "双钉血案报道配图2"
+        },
+        {
+          "file": "img/03-execution.jpg",
+          "source_url": "http://dingyue.ws.126.net/2021/0426/e4471baaj00qs5oi90016d000hs009sp.jpg",
+          "caption": "双钉血案报道配图3"
+        }
+      ],
+      "notes": "网易原文图片经 referer 下载成功；该报道是确认陈振纲法院职务的关键公开来源。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/1947-shuangding-blood-case"
+    },
+    {
+      "slug": "hankou-court-archive-leads",
+      "title": "汉口法院与陈振纲档案线索",
+      "title_en": "Archival leads for Hankou court and Chen Zhenggang",
+      "date": "2026-12-09",
+      "outlet": "本档案检索记录",
+      "url": null,
+      "type": "research_note",
+      "summary": "线上公开检索未发现以陈振纲/陈正纲署名的汉口法院人事档案全文，但找到可线下查档的馆藏线索：武汉市档案馆藏民国汉口市政府及司法、金融、工商业档案；湖北省档案馆“民国历史档案15万”中有湖北汉口地方法院案卷目录（LS007、LS052等）；武汉市诉讼档案馆藏诉讼档案317,260卷；武汉市志·政法志记载汉口地方法院刑事庭庭长编制。建议线下查武汉市档案馆、湖北省档案馆、武汉市诉讼档案馆及武汉地方志办公室，检索汉口地方法院全宗、刑庭人事与1946—1947年案卷。",
+      "images": [],
+      "notes": "本条是检索结论与馆藏线索，不是媒体原文。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/hankou-court-archive-leads"
+    },
+    {
+      "slug": "hankou-court-gazetteer-table",
+      "title": "武汉市志·政法志：汉口地方法院主官名录与刑事庭编制",
+      "title_en": "Wuhan Gazetteer: Hankou court heads and criminal division staffing",
+      "date": "《武汉市志·政法志》1993年出版；记述1840—1985年",
+      "outlet": "武汉地方志编纂委员会《武汉市志·政法志》",
+      "url": "http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1071/category_id/409646.html",
+      "type": "gazetteer",
+      "summary": "武汉市志·政法志记载汉口地方法院沿革与人事编制：1927年汉口市法院审检人员16人，刑庭庭长1人；1936年汉口地方法院62人，刑事一庭庭长1人、刑事二庭庭长1人；1945年后汉口地方法院97人，设推事兼院长、推事兼庭长等；1947年特种刑事案件指定刑庭庭长和专门推事承办。附表77为汉口审判厅、法院主官名录（院长），表78武昌、表79汉阳；表中未列陈振纲/陈正纲，说明刑庭庭长名录需查档案或后续志书。",
+      "images": [
+        {
+          "file": "img/table77-hankou-court-heads.jpg",
+          "source_url": "https://whfzg.org.cn/upload/bookimg/1071/OEBPS/Images/300_01.jpg",
+          "caption": "表77 汉口审判厅、法院主官名录"
+        },
+        {
+          "file": "img/table78-wuchang-court-heads.jpg",
+          "source_url": "https://whfzg.org.cn/upload/bookimg/1071/OEBPS/Images/301_01.jpg",
+          "caption": "表78 武昌审判厅、法院主官名录"
+        },
+        {
+          "file": "img/table79-hanyang-court-heads.jpg",
+          "source_url": "https://whfzg.org.cn/upload/bookimg/1071/OEBPS/Images/301_02.jpg",
+          "caption": "表79 汉阳地方法院主官名录"
+        }
+      ],
+      "notes": "地方志附表图片已下载；表中未列陈振纲，不能据此确认其刑庭庭长任期，但提供了汉口地方法院刑庭编制与院长名录的制度背景。",
+      "local_path": "docs/about/03.chen-shu-san/archive/items/hankou-court-gazetteer-table"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "chinanews-old-pharmacy",
+  "title": "网友开设网上博物馆 回放老药店老码头繁华细节",
+  "title_en": "Online museum recalls old Hankou pharmacies and docks",
+  "date": "2012-02-22",
+  "outlet": "中国新闻网",
+  "url": "https://www.chinanews.com.cn/cul/2012/02-22/3687620.shtml",
+  "type": "media_report",
+  "summary": "中新网报道武汉网友开设网上博物馆，展示清末汉口仁济医院、陈太乙药店药罐等实物照片，回放老药店与老码头繁华细节。文中提及陈太乙1922年创办、1952年等沿革信息（页面抓取文字编码异常，仅保留图片与摘要）。",
+  "images": [
+    {
+      "file": "img/01.jpg",
+      "source_url": "http://www.chinanews.com/cr/2012/0222/3214724153.jpg",
+      "caption": "清末汉口仁济医院"
+    },
+    {
+      "file": "img/02.jpg",
+      "source_url": "http://www.chinanews.com/cr/2012/0222/1682326587.jpg",
+      "caption": "陈太乙药店的药罐"
+    }
+  ],
+  "notes": "页面正文抓取出现编码异常；图片已下载。",
+  "local_path": "docs/about/02.chen-huan-zhang/archive/items/chinanews-old-pharmacy"
+}

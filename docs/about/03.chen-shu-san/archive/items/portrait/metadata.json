@@ -1,0 +1,19 @@
+{
+  "slug": "portrait",
+  "title": "陈树三肖像（现有站点图）",
+  "title_en": "Portrait of Chen Shusan",
+  "date": "不详",
+  "outlet": "herbertyang.xyz 现有站点",
+  "url": "https://herbertyang.xyz/docs/about/chen-shu-san/",
+  "type": "image_record",
+  "summary": "现有陈树三页面的肖像图，用于人物档案与后续网页素材。",
+  "images": [
+    {
+      "file": "img/chen-shu-san.jpg",
+      "source_url": "existing docs/about/03.chen-shu-san/img/chen-shu-san.jpg",
+      "caption": "陈树三肖像"
+    }
+  ],
+  "notes": "现有站点图。",
+  "local_path": "docs/about/03.chen-shu-san/archive/items/portrait"
+}

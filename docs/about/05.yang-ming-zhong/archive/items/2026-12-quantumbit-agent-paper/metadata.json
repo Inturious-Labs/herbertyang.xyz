@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-quantumbit-agent-paper",
+  "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+  "title_en": "A 2001 Chinese multi-agent CAPP paper goes viral",
+  "date": "2026-12-05",
+  "outlet": "量子位 QbitAI（网易号同步转载）",
+  "url": "https://www.qbitai.com/2026/12/515519.html",
+  "type": "media_report",
+  "summary": "2026年12月量子位报道：网友重新发现盛步云、杨明忠2001年发表于《中国机械工程》的《基于多Agent技术的CAPP系统体系结构的研究》。文章逐条解读论文中的Agent自治、学习与记忆、人机交互、协商、多Agent三种体系结构（上下级、对等、分层）与五类Agent（产品、协调、资源、执行、用户），并介绍两位作者生平与CAPP背景。",
+  "images": [
+    {
+      "file": "img/01-agent-definition.webp",
+      "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/b8b1b20ec3ba29b752967716fd1dd68c.webp",
+      "caption": "论文Agent概念页"
+    },
+    {
+      "file": "img/02-agent-memory.webp",
+      "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/22b1041b9d3ab07ad711bcec3c4ec6b7.webp",
+      "caption": "Agent学习与记忆段落"
+    },
+    {
+      "file": "img/03-multi-agent-structure.webp",
+      "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/b506186b0e0e9ea911b3a4bd9044da0b.webp",
+      "caption": "多Agent体系结构图"
+    },
+    {
+      "file": "img/04-five-agent-types.webp",
+      "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/e2b172af52cf5379c1f7c045bc8dc79b.webp",
+      "caption": "五类Agent分工"
+    },
+    {
+      "file": "img/05-sheng-buyun.jpeg",
+      "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/1e3a1a0b91975a51e591675deff66e57.jpeg",
+      "caption": "盛步云"
+    },
+    {
+      "file": "img/06-yang-mingzhong.jpeg",
+      "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/4226bf63dc90b94530ad64b55a08ddd4.jpeg",
+      "caption": "杨明忠"
+    },
+    {
+      "file": "img/07-fudan-agents.webp",
+      "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/cec69096801d432803b34214f9375cd8.webp",
+      "caption": "1999年前后复旦多Agent研究"
+    },
+    {
+      "file": "img/08-robocup-agents.webp",
+      "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/25e5b3337bde1fa8b48d62ca59e4ce81.webp",
+      "caption": "国防科大机器人足球仿真"
+    },
+    {
+      "file": "img/09-tsinghua-norms.webp",
+      "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/8675fe2960d9a8ba76e868bf4418cb17.webp",
+      "caption": "清华Agent社会规范研究"
+    }
+  ],
+  "notes": "图片为量子位站内原图下载。网易号转载页使用 nimg.ws.126.net 缩略图，未单独下载。",
+  "local_path": "docs/about/05.yang-ming-zhong/archive/items/2026-12-quantumbit-agent-paper"
+}

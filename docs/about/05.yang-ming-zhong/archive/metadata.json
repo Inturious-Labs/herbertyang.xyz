@@ -1,0 +1,411 @@
+{
+  "person": "杨明忠",
+  "archive": "docs/about/05.yang-ming-zhong/archive",
+  "scope": "full career archive: university pages, oral history, media reports, books, 2001 CAPP paper, institutional name evolution",
+  "item_count": 18,
+  "items": [
+    {
+      "slug": "2023-whut-oral-history",
+      "title": "从优秀走向卓越——杨明忠教授访谈录",
+      "title_en": "Oral history interview: Professor Yang Mingzhong",
+      "date": "访谈 2023-02；发表 2023-12-12",
+      "outlet": "武汉理工大学档案馆《百年理工·口述实录》",
+      "url": "http://arc.whut.edu.cn/content/xinwentongzhi/congyouxiuzouxiangzhuoyue-yangmingzhongjiaoshoufangtanlu",
+      "type": "university_page",
+      "summary": "武汉理工大学档案馆对杨明忠教授的深度口述访谈。回顾华中工学院求学、邯峰安电业局与马头发电厂、1973年调入湖北农业机械学院（武汉工学院）、黄文治教授的科研助手经历、破格晋升教授与1990年学校第一个机械设计及理论博士点、意大利/美国访学、1980年《Wear》首篇论文挑战美国标准、机电工程学院院长任期、指导学生樊建春与梁华，以及妻子陈宏薇对其英语的影响。",
+      "images": [
+        {
+          "file": null,
+          "source_url": "http://i.whut.edu.cn/bmxw/zsdw/dag/202312/W020231212324133845257.jpg",
+          "caption": "杨明忠教授",
+          "download_status": "blocked_from_local_network"
+        },
+        {
+          "file": null,
+          "source_url": "http://i.whut.edu.cn/bmxw/zsdw/dag/202312/W020231212324133853125.jpg",
+          "caption": "博士生樊建春与校领导、指导教师合影，前排右二为杨明忠",
+          "download_status": "blocked_from_local_network"
+        },
+        {
+          "file": null,
+          "source_url": "http://i.whut.edu.cn/bmxw/zsdw/dag/202312/W020231212324133870350.jpg",
+          "caption": "欧洲留学留影",
+          "download_status": "blocked_from_local_network"
+        }
+      ],
+      "notes": "原文图片位于 i.whut.edu.cn，本机网络访问超时；图片 URL 已记录，可在可访问该主机的环境补下载。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2023-whut-oral-history"
+    },
+    {
+      "slug": "2023-whut-huang-wenzhi",
+      "title": "百年理工 群英荟萃 | 黄文治：我国电力工业和摩擦学学科的奠基者",
+      "title_en": "Huang Wenzhi: founder of China's tribology discipline",
+      "date": "2023-03-24",
+      "outlet": "武汉理工大学档案馆 / 武汉理工大学新闻经纬",
+      "url": "http://arc.whut.edu.cn/content/huandengpianxinwen/bainianligong-qunyinghuicui",
+      "type": "university_page",
+      "summary": "黄文治教授传记。文中明确记载杨明忠是黄文治的科研助手与摩擦学学科接班人，并附“学校首届机械学博士生樊建春与黄文治教授（右二）、指导教师杨明忠（左二）等合影”。文末注明史料来自访谈胡志东、杨明忠、刘佐民的口述资料。",
+      "images": [
+        {
+          "file": "img/W020230324652382832035.jpg",
+          "source_url": "https://news.whut.edu.cn/zhxw/202303/W020230324652382832035.jpg",
+          "caption": "黄文治教授"
+        },
+        {
+          "file": "img/W020230324652382844879.jpg",
+          "source_url": "https://news.whut.edu.cn/zhxw/202303/W020230324652382844879.jpg",
+          "caption": "1992年宋平会见原资源委员会人士"
+        },
+        {
+          "file": "img/W020230324652382857640.jpg",
+          "source_url": "https://news.whut.edu.cn/zhxw/202303/W020230324652382857640.jpg",
+          "caption": "黄文治与摩擦学研究所研究人员"
+        },
+        {
+          "file": "img/W020230324652382864640.jpg",
+          "source_url": "https://news.whut.edu.cn/zhxw/202303/W020230324652382864640.jpg",
+          "caption": "首届机械学博士生樊建春与黄文治、杨明忠合影"
+        },
+        {
+          "file": "img/W020230324652382885746.jpg",
+          "source_url": "https://news.whut.edu.cn/zhxw/202303/W020230324652382885746.jpg",
+          "caption": "黄文治在英国"
+        },
+        {
+          "file": "img/W020230324652382897713.jpg",
+          "source_url": "https://news.whut.edu.cn/zhxw/202303/W020230324652382897713.jpg",
+          "caption": "1981年全国第一期摩擦学师资培训班"
+        }
+      ],
+      "notes": "图片经 Wayback Machine 归档副本下载；原始新闻页当前本机不可直接访问。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2023-whut-huang-wenzhi"
+    },
+    {
+      "slug": "2018-whut-liang-hua",
+      "title": "【湖北日报】黑马！这位湖北校友新任华为董事长！为人低调，有员工都不知道他",
+      "title_en": "Hubei Daily: Liang Hua, new Huawei chairman",
+      "date": "2018-03-24",
+      "outlet": "湖北日报（武汉理工大学新闻经纬转载）",
+      "url": "https://news.whut.edu.cn/mtlg/201803/t20180324_766349.shtml",
+      "type": "media_report",
+      "summary": "报道梁华出任华为董事长。文中称梁华是上世纪90年代末武汉汽车工业大学机电工程学院全日制博士，当年是学院学术新星；这与杨明忠口述“第二个招的学生是梁华，后来担任华为董事长”互相印证。",
+      "images": [],
+      "notes": "新闻经纬原文页面本机访问受限；无本地图片。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2018-whut-liang-hua"
+    },
+    {
+      "slug": "2026-whut-wu-gaochao",
+      "title": "【校友之光】吴高潮：怀红色初心梦想 展制造强国担当",
+      "title_en": "Alumnus spotlight: Wu Gaochao",
+      "date": "2026-04-03",
+      "outlet": "武汉理工大学新闻经纬",
+      "url": "https://news.whut.edu.cn/zhxw/202604/t20260403_1393502.shtml",
+      "type": "media_report",
+      "summary": "吴高潮校友报道：本科材料科学与工程学院热处理专业，硕士机电工程学院机械学专业，博士管理学院管理科学与工程专业；现任厦门钨业股份有限公司党委副书记、总裁。可作为杨明忠学生名录的公开佐证之一，但文中未直接点名杨明忠为指导教师。",
+      "images": [],
+      "notes": "原文页面本机访问受限；无本地图片。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2026-whut-wu-gaochao"
+    },
+    {
+      "slug": "profile-zgkjcx",
+      "title": "杨明忠——机电工程专家",
+      "title_en": "Yang Mingzhong — mechanical engineering expert",
+      "date": "不详",
+      "outlet": "中国科技创新网",
+      "url": "http://www.zgkjcx.com/Article/ShowArticle.asp?ArticleID=12680",
+      "type": "profile",
+      "summary": "公开人物简介：现任武汉理工大学机电学院教授、博士生导师；1966年华中工学院动力机械专业本科毕业；毕业后至1973年在电力部邯峰安电业局从事机械设计和制造；1973年调入湖北农业机械学院（武汉工学院），任机械系副教授、教授、博士生导师、机电工程学院院长。长期从事机械学教学科研，是学校机械工程学科带头人。",
+      "images": [],
+      "notes": "站点有 cookie/跳转防护，正文经搜索摘要与站内资料页综合；图片未获取。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/profile-zgkjcx"
+    },
+    {
+      "slug": "2026-12-quantumbit-agent-paper",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "title_en": "A 2001 Chinese multi-agent CAPP paper goes viral",
+      "date": "2026-12-05",
+      "outlet": "量子位 QbitAI（网易号同步转载）",
+      "url": "https://www.qbitai.com/2026/12/515519.html",
+      "type": "media_report",
+      "summary": "2026年12月量子位报道：网友重新发现盛步云、杨明忠2001年发表于《中国机械工程》的《基于多Agent技术的CAPP系统体系结构的研究》。文章逐条解读论文中的Agent自治、学习与记忆、人机交互、协商、多Agent三种体系结构（上下级、对等、分层）与五类Agent（产品、协调、资源、执行、用户），并介绍两位作者生平与CAPP背景。",
+      "images": [
+        {
+          "file": "img/01-agent-definition.webp",
+          "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/b8b1b20ec3ba29b752967716fd1dd68c.webp",
+          "caption": "论文Agent概念页"
+        },
+        {
+          "file": "img/02-agent-memory.webp",
+          "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/22b1041b9d3ab07ad711bcec3c4ec6b7.webp",
+          "caption": "Agent学习与记忆段落"
+        },
+        {
+          "file": "img/03-multi-agent-structure.webp",
+          "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/b506186b0e0e9ea911b3a4bd9044da0b.webp",
+          "caption": "多Agent体系结构图"
+        },
+        {
+          "file": "img/04-five-agent-types.webp",
+          "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/e2b172af52cf5379c1f7c045bc8dc79b.webp",
+          "caption": "五类Agent分工"
+        },
+        {
+          "file": "img/05-sheng-buyun.jpeg",
+          "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/1e3a1a0b91975a51e591675deff66e57.jpeg",
+          "caption": "盛步云"
+        },
+        {
+          "file": "img/06-yang-mingzhong.jpeg",
+          "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/4226bf63dc90b94530ad64b55a08ddd4.jpeg",
+          "caption": "杨明忠"
+        },
+        {
+          "file": "img/07-fudan-agents.webp",
+          "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/cec69096801d432803b34214f9375cd8.webp",
+          "caption": "1999年前后复旦多Agent研究"
+        },
+        {
+          "file": "img/08-robocup-agents.webp",
+          "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/25e5b3337bde1fa8b48d62ca59e4ce81.webp",
+          "caption": "国防科大机器人足球仿真"
+        },
+        {
+          "file": "img/09-tsinghua-norms.webp",
+          "source_url": "https://i.qbitai.com/wp-content/uploads/2026/12/8675fe2960d9a8ba76e868bf4418cb17.webp",
+          "caption": "清华Agent社会规范研究"
+        }
+      ],
+      "notes": "图片为量子位站内原图下载。网易号转载页使用 nimg.ws.126.net 缩略图，未单独下载。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2026-12-quantumbit-agent-paper"
+    },
+    {
+      "slug": "2026-12-sina-agent-paper",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "title_en": "Sina repost of the viral 2001 multi-agent CAPP paper story",
+      "date": "2026-12-05",
+      "outlet": "新浪新闻（转载量子位/网易号）",
+      "url": "https://k.sina.cn/article_5952915720_162d24908067058dql.html",
+      "type": "media_report",
+      "summary": "新浪新闻转载量子位报道，内容与量子位一致：盛步云、杨明忠2001年CAPP多Agent论文被重新发现，讨论Agent能力、三种体系结构与五类Agent。",
+      "images": [
+        {
+          "file": "img/01-sina.jpg",
+          "source_url": "http://k.sinaimg.cn/n/spider20261205/497/w640h657/20261205/efd9-1e9edf3ebd92399ac59fd00039ec78a8.jpg/w700d1q75cms.jpg",
+          "caption": "论文相关图1"
+        },
+        {
+          "file": "img/02-sina.jpg",
+          "source_url": "http://k.sinaimg.cn/n/spider20261205/593/w640h753/20261205/2c04-e2fa2ca21fe23f3afcf4b75c9e08a266.jpg/w700d1q75cms.jpg",
+          "caption": "论文相关图2"
+        },
+        {
+          "file": "img/03-sina.jpg",
+          "source_url": "http://k.sinaimg.cn/n/spider20261205/647/w640h807/20261205/f483-420393d7402f1330d7e9f5b39846564b.jpg/w700d1q75cms.jpg",
+          "caption": "论文相关图3"
+        },
+        {
+          "file": "img/04-sina.jpg",
+          "source_url": "http://k.sinaimg.cn/n/spider20261205/404/w640h564/20261205/87f0-7ad2eb7f08ff0cd5f31fd874cb2842c5.jpg/w700d1q75cms.jpg",
+          "caption": "论文相关图4"
+        },
+        {
+          "file": "img/05-sina.jpg",
+          "source_url": "http://k.sinaimg.cn/n/spider20261205/311/w640h471/20261205/14a7-984b1adc9f46478c65167cc82fdac41a.jpg/w700d1q75cms.jpg",
+          "caption": "论文相关图5"
+        },
+        {
+          "file": "img/06-sina.jpg",
+          "source_url": "http://k.sinaimg.cn/n/spider20261205/334/w640h494/20261205/77d7-3e05020f7f0fe7573e072bd99e9d75f8.jpg/w700d1q75cms.jpg",
+          "caption": "论文相关图6"
+        },
+        {
+          "file": "img/07-sina.jpg",
+          "source_url": "http://k.sinaimg.cn/n/spider20261205/141/w640h301/20261205/cef0-090dd95e7686728e2d34ec0d26cf0a65.jpg/w700d1q75cms.jpg",
+          "caption": "论文相关图7"
+        },
+        {
+          "file": "img/08-sina.jpg",
+          "source_url": "http://k.sinaimg.cn/n/spider20261205/370/w640h530/20261205/f5a1-576b75dd1f2843c9a5f7cdac50513a8f.jpg/w700d1q75cms.jpg",
+          "caption": "论文相关图8"
+        },
+        {
+          "file": "img/09-sina.jpg",
+          "source_url": "http://k.sinaimg.cn/n/spider20261205/216/w640h376/20261205/f121-18bc7effc9d42a146f12aa823cdc0566.jpg/w700d1q75cms.jpg",
+          "caption": "论文相关图9"
+        }
+      ],
+      "notes": "新浪原页在部分网络环境下无法抓取；图片已直接下载。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2026-12-sina-agent-paper"
+    },
+    {
+      "slug": "2026-11-80aj-agent-paper",
+      "title": "追了25年才追上：2001年中国论文已系统设计多Agent协作架构",
+      "title_en": "Catching up after 25 years: a 2001 paper already designed multi-agent collaboration",
+      "date": "2026-11-23",
+      "outlet": "80AJ",
+      "url": "https://www.80aj.com/2026/11/23/multi-agent-architecture-2001/",
+      "type": "media_report",
+      "summary": "80AJ评论文章：V2EX网友分享盛步云、杨明忠2001年论文；文章归纳论文已系统讨论Agent自主行动、学习记忆、人机交流、相互协调与应变，并划分三种多Agent结构和五类Agent。核心观点：Agent概念并非大模型时代发明，大模型补上推理短板才让智能体落地。",
+      "images": [],
+      "notes": "页面内仅有广告横幅图，无文章配图。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2026-11-80aj-agent-paper"
+    },
+    {
+      "slug": "2026-cctest-agent-paper",
+      "title": "Agent Memory and Collaboration in a 1999 CAPP Paper",
+      "title_en": "English-language analysis of the 1999 CAPP multi-agent paper",
+      "date": "不详（2026年前后）",
+      "outlet": "CCTest.ai",
+      "url": "https://cctest.ai/en/articles/a-1999-capp-paper-explored-agent-memory-and-collaboration",
+      "type": "media_report",
+      "summary": "英文文章，回顾盛步云、杨明忠2001年CAPP多Agent论文（收稿1999年），讨论Agent记忆与协作、多Agent架构及其与当代Agent设计的呼应。",
+      "images": [],
+      "notes": "无文章配图。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2026-cctest-agent-paper"
+    },
+    {
+      "slug": "2026-11-x-post",
+      "title": "Wei佳 on X：一篇1999年收稿的2页中文论文，今天在X简中圈拿了83万浏览",
+      "title_en": "X post by Wei Jia about the 2001 CAPP paper",
+      "date": "2026-11",
+      "outlet": "X / @LiuweijiaVip",
+      "url": "https://x.com/LiuweijiaVip/status/2124896083121955116",
+      "type": "social_media",
+      "summary": "X 用户 Wei佳发布该论文的扫描原件与解读，称这篇1999年收稿的两页中文论文在X简中圈获得83万浏览；帖文强调论文全名、作者盛步云与杨明忠。",
+      "images": [],
+      "notes": "X 页面抓取受限；仅据搜索摘要记录。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2026-11-x-post"
+    },
+    {
+      "slug": "2026-11-v2ex-thread",
+      "title": "还是中国牛人多啊！人们吭哧吭哧搞了25年，总算追上了盛教授的脚步",
+      "title_en": "V2EX thread on the 2001 CAPP paper",
+      "date": "2026-11",
+      "outlet": "V2EX",
+      "url": "https://www.v2ex.com/t/1259264",
+      "type": "forum_thread",
+      "summary": "V2EX 帖子分享2001年《中国机械工程》论文《基于多Agent技术的CAPP系统体系结构的研究》，作者盛步云、杨明忠；讨论中国早期多Agent研究与当今AI热潮的呼应。",
+      "images": [],
+      "notes": "V2EX 页面 403，仅据搜索摘要记录。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2026-11-v2ex-thread"
+    },
+    {
+      "slug": "2026-11-nodeseek-thread",
+      "title": "这个时代走了25年，终于追上了盛教授当年的构想！",
+      "title_en": "NodeSeek thread on Sheng Buyun and Yang Mingzhong's 2001 paper",
+      "date": "2026-11",
+      "outlet": "NodeSeek",
+      "url": "https://www.nodeseek.com/post-1074709-1",
+      "type": "forum_thread",
+      "summary": "NodeSeek 帖子讨论盛步云、杨明忠2001年CAPP多Agent论文，称其构想经过25年才被当今AI Agent热潮追上。",
+      "images": [],
+      "notes": "页面抓取超时；仅据搜索摘要记录。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2026-11-nodeseek-thread"
+    },
+    {
+      "slug": "2026-11-ai-club-repost",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "title_en": "AI Club repost of the viral CAPP paper story",
+      "date": "不详（2026年）",
+      "outlet": "AI Club",
+      "url": "https://www.ai-club.cn/news-article/75366",
+      "type": "media_report",
+      "summary": "AI Club 转载量子位报道：盛步云、杨明忠2001年CAPP多Agent论文被重新发现，讨论Agent能力与多Agent架构。",
+      "images": [],
+      "notes": "转载页无独立配图；内容与量子位一致。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2026-11-ai-club-repost"
+    },
+    {
+      "slug": "2001-cme-capp-paper",
+      "title": "基于多Agent技术的CAPP系统体系结构的研究",
+      "title_en": "Research on the architecture of a CAPP system based on multi-agent technology",
+      "date": "2001-02",
+      "outlet": "《中国机械工程》第12卷第2期，2001年2月",
+      "url": "https://www.doc88.com/p-4394726305361.html",
+      "type": "paper",
+      "summary": "原始论文：盛步云、杨明忠。文章编号1004-132X(2001)02-0166-02；中图分类号TP391；收稿日期1999-11-10；基金项目湖北省重点科技攻关项目（991P0207）、武汉市青年科技晨光计划（200050004039）。提出面向拟实制造CAPP系统的多Agent体系结构，讨论三种多Agent结构与五类Agent。",
+      "images": [
+        {
+          "file": "img/page-1.png",
+          "source_url": "local PDF: 2001_盛步云_杨明忠_多Agent_CAPP_readable.pdf",
+          "caption": "论文第1页扫描"
+        },
+        {
+          "file": "img/page-2.png",
+          "source_url": "local PDF: 2001_盛步云_杨明忠_多Agent_CAPP_readable.pdf",
+          "caption": "论文第2页扫描"
+        },
+        {
+          "file": "img/page-3.png",
+          "source_url": "local PDF: 2001_盛步云_杨明忠_多Agent_CAPP_readable.pdf",
+          "caption": "论文第3页扫描"
+        },
+        {
+          "file": "img/page-4.png",
+          "source_url": "local PDF: 2001_盛步云_杨明忠_多Agent_CAPP_readable.pdf",
+          "caption": "论文第4页扫描（英文摘要页）"
+        }
+      ],
+      "notes": "页面图像由本地扫描 PDF 渲染；PDF 原件在 /Users/zire/Downloads/2001_盛步云_杨明忠_多Agent_CAPP_readable.pdf。doc88 页面抓取不完整。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2001-cme-capp-paper"
+    },
+    {
+      "slug": "2001-machinery-design-book",
+      "title": "机械设计",
+      "title_en": "Machine Design textbook",
+      "date": "2001-10",
+      "outlet": "武汉理工大学出版社（武汉工业大学）",
+      "url": "https://book.douban.com/subject/1514476/",
+      "type": "book",
+      "summary": "杨明忠、朱家诚编，普通高等学校机械设计制造及其自动化专业新编系列教材；2001年10月出版，285页，ISBN 9787562917250。杨明忠另主编《摩擦学设计基础》（1996）与英文版《MACHINERY DESIGN》（2004/2006）。",
+      "images": [
+        {
+          "file": "img/cover.jpg",
+          "source_url": "https://img9.doubanio.com/view/subject/l/public/s5829055.jpg",
+          "caption": "《机械设计》封面"
+        }
+      ],
+      "notes": "豆瓣封面下载成功。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2001-machinery-design-book"
+    },
+    {
+      "slug": "whut-name-evolution",
+      "title": "武汉理工大学信息公开网：学校沿革与章程序言",
+      "title_en": "WHUT institutional history and name evolution",
+      "date": "现行章程（2000年后）",
+      "outlet": "武汉理工大学信息公开网",
+      "url": "http://xxgk.whut.edu.cn/jbxx/zdgf/xxzc/",
+      "type": "university_page",
+      "summary": "武汉理工大学溯源1898年湖北工艺学堂，2000年5月27日由武汉工业大学、武汉交通科技大学、武汉汽车工业大学合并组建。武汉汽车工业大学起源于1958年武汉工学院，历经调整合并，1995年更名为武汉汽车工业大学，隶属原中国汽车工业总公司。这是杨明忠任教单位名称变化的关键证据。",
+      "images": [],
+      "notes": "用于校名沿革背景，不是杨明忠个人报道。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/whut-name-evolution"
+    },
+    {
+      "slug": "whut-auto-college-history",
+      "title": "历史沿革-武汉理工大学汽车工程学院",
+      "title_en": "History of WHUT School of Automotive Engineering",
+      "date": "现行",
+      "outlet": "武汉理工大学汽车工程学院",
+      "url": "http://auto.whut.edu.cn/xyjj/lsyg/",
+      "type": "university_page",
+      "summary": "汽车工程学院源于1957年华中工学院重设的汽车拖拉机专业；1961年武汉工学院、湖北化工学院、湖北工学院合并成立新的武汉工学院；1983年武汉工学院由机械工业部划归中国汽车工业总公司管理；1994年成立汽车工程学院；2000年三校合并组建武汉理工大学。",
+      "images": [],
+      "notes": "用于校名/院系沿革背景。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/whut-auto-college-history"
+    },
+    {
+      "slug": "2025-cae-roadmap",
+      "title": "《中国制造业重点领域技术创新绿皮书——技术路线图（2025）》发布",
+      "title_en": "2025 China manufacturing technology roadmap release",
+      "date": "2025-12-30",
+      "outlet": "中国工程院 / 人民网 / 中新网",
+      "url": "https://www.cae.cn/cae/html/main/col96/2026-01/09/20260109084535671929510_1.html",
+      "type": "context",
+      "summary": "背景资料：杨明忠现有简介称其2016年参与负责完成中国工程院重大项目“2025中国创新设计制造路线图”。公开报道确认2025路线图由国家制造强国建设战略咨询委员会、中国工程院战略咨询中心编著，70余位院士、上千位专家参与，但公开新闻未点名杨明忠。",
+      "images": [],
+      "notes": "context-only; 未在公开报道中确认杨明忠个人署名。",
+      "local_path": "docs/about/05.yang-ming-zhong/archive/items/2025-cae-roadmap"
+    }
+  ]
+}

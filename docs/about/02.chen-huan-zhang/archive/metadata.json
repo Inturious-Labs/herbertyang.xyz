@@ -1,0 +1,173 @@
+{
+  "person": "陈焕章",
+  "archive": "docs/about/02.chen-huan-zhang/archive",
+  "scope": "gazetteer, brand history, oral history, media reports, existing site articles",
+  "item_count": 8,
+  "items": [
+    {
+      "slug": "2005-ccnu-journal-wuhan-chamber",
+      "title": "武汉市工商联与社会主义改造（2005年华中师范大学学报论文）",
+      "title_en": "Wuhan Chamber of Commerce and socialist transformation (2005 CCNU journal article)",
+      "date": "2005（《华中师范大学学报：人文社科版》2005年第5期）",
+      "outlet": "魏文享、杨天树；华中师范大学学报",
+      "url": "http://journal.ccnu.edu.cn/sk/CN/volumn/volumn_1201.shtml",
+      "type": "academic_paper",
+      "summary": "论文梳理武汉市工商联成立与社会主义改造。文中记载陈焕章曾任武汉市工商联筹委会副主委，1952年3月在“五反”运动中被议决撤销副主委职务，原因是拖延抗拒、隐匿财物、拖欠物款。这是陈焕章在1949年后公开史料中的一条明确记录。",
+      "images": [
+        {
+          "file": "img/gongshang1.jpeg",
+          "source_url": "existing docs/about/02.chen-huan-zhang/2005-05-25/img/gongshang1.jpeg",
+          "caption": "论文配图"
+        }
+      ],
+      "notes": "现有站点页 2005-05-25 已收录该文；图片沿用现有页。",
+      "local_path": "docs/about/02.chen-huan-zhang/archive/items/2005-ccnu-journal-wuhan-chamber"
+    },
+    {
+      "slug": "2022-dadong-lane",
+      "title": "老汉口华界大董家巷片 拆还是留？",
+      "title_en": "Old Hankou Dadong Lane historic buildings",
+      "date": "2022-10-22",
+      "outlet": "人文武汉志愿者团队 / 微信公众号",
+      "url": "https://mp.weixin.qq.com/s/G1BeQbRNdHnIE6yJdiyZkA",
+      "type": "media_report",
+      "summary": "文章记录大董家巷片区历史建筑，明确写到：武汉著名老字号药店“陈太乙”，1922年由洪湖新堤人陈焕章创办；民国时期在郭家巷（今民权路）白布街口建临街砖混楼房；大董家巷21号为陈太乙房产，陈宏愚回忆为陈家大家庭所居房产。",
+      "images": [
+        {
+          "file": "img/dadong17.png",
+          "source_url": "existing docs/about/02.chen-huan-zhang/2022-10-22/img/dadong17.png",
+          "caption": "大董家巷21号陈太乙房产"
+        },
+        {
+          "file": "img/dadong18.jpeg",
+          "source_url": "existing docs/about/02.chen-huan-zhang/2022-10-22/img/dadong18.jpeg",
+          "caption": "90年代拆除的花楼街民权路口陈太乙"
+        }
+      ],
+      "notes": "现有站点页 2022-10-22；图片沿用现有页。",
+      "local_path": "docs/about/02.chen-huan-zhang/archive/items/2022-dadong-lane"
+    },
+    {
+      "slug": "2023-hanyang-bang",
+      "title": "老汉口，汉阳帮是柱头（上）",
+      "title_en": "Hankou's Hanyang merchants",
+      "date": "2023-03-07",
+      "outlet": "王琼辉 / 微信公众号",
+      "url": "https://mp.weixin.qq.com/s/lTHoQ-v1luwQr47QADYshA",
+      "type": "media_report",
+      "summary": "文章介绍汉口商业中的汉阳/蔡甸商人，陈焕章条目：早年随父在汉口新茂元粮食行协助经营；1918年继承父业开设新茂昌粮食行；1920年改组为新茂昌协记粮食行任经理，成为汉口最大粮商之一；1926年被选为汉口粮业帮董；1928年当选汉口商会委员；1932年与人合资开设德昌号；经营粮食、棉花、桐油、布匹、食盐、煤油等；武汉沦陷前夕避居法租界；1945年后任汉口商会筹备会副主任，恢复德昌号，1948年开设慎昌号；1949年后任武汉市工商联筹备会副主任委员、武汉市各界人民代表会议协商委员会第一、二届委员、武汉市粮食局顾问。",
+      "images": [
+        {
+          "file": "img/hanyang1.jpeg",
+          "source_url": "existing docs/about/02.chen-huan-zhang/2023-03-07/img/hanyang1.jpeg",
+          "caption": "汉阳帮相关图"
+        },
+        {
+          "file": "img/hanyang2.jpeg",
+          "source_url": "existing docs/about/02.chen-huan-zhang/2023-03-07/img/hanyang2.jpeg",
+          "caption": "华清街/汉阳帮相关图"
+        }
+      ],
+      "notes": "现有站点页 2023-03-07；图片沿用现有页。",
+      "local_path": "docs/about/02.chen-huan-zhang/archive/items/2023-hanyang-bang"
+    },
+    {
+      "slug": "hanyang-county-gazetteer",
+      "title": "汉阳区志（下）：陈焕章人物条目",
+      "title_en": "Hanyang County Gazetteer entry for Chen Huanzhang",
+      "date": "地方志（出版年代未确认）",
+      "outlet": "武汉地方志数字方志馆《汉阳区志》",
+      "url": "http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/36/category_id/3781.html",
+      "type": "gazetteer",
+      "summary": "方志条目：陈焕章（1894—1966），汉阳（今武汉蔡甸）人，近代实业家。早年随父在汉口新茂元粮食行协助经营；1918年与父友筹集资金，仍用新茂元行帖并租赁原址，合组新茂昌粮食行，任司账和营业员；1920年增资改组为新茂协记粮食行，任经理，业务日渐发展，成为汉口最大粮商之一；1926年被推为汉口粮食行业帮董；1928年当选汉口商会委员。",
+      "images": [],
+      "notes": "方志页为动态加载，正文据搜索摘要；与陈太乙博物馆“洪湖新堤人”籍贯记载存在冲突。",
+      "local_path": "docs/about/02.chen-huan-zhang/archive/items/hanyang-county-gazetteer"
+    },
+    {
+      "slug": "chen-taiyi-old-brand-museum",
+      "title": "陈太乙 - 商务部老字号数字博物馆",
+      "title_en": "Chen Taiyi — MOFCOM time-honored brand museum",
+      "date": "品牌创立1922；认定湖北老字号2021-12-09",
+      "outlet": "商务部老字号数字博物馆",
+      "url": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/51cc0d59ee6440c092113d3888df5536",
+      "type": "brand_record",
+      "summary": "品牌记录：陈太乙创立于1922年，所属企业武汉初开堂药业有限公司陈太乙药店，2021-12-09被湖北省商务厅认定为老字号。品牌介绍称1922年洪湖新堤人陈焕章在做“匹头”生意有所积累后，因笃信佛教，投资6000银元，在郭家巷口（今广益桥）购地200平方米，由汉亚营造厂建起两层临街楼，取己姓与“太乙真人必有灵丹妙药”之意创办陈太乙中药店，注册所有人为其四子陈正权，委托王金山全权管理。",
+      "images": [
+        {
+          "file": "img/01-chen-taiyi-brand.jpg",
+          "source_url": "https://lzhbwgresources.mofcom.gov.cn//thb/image/358x298/9ecc82af01d44c89bd1b2621985cd0aa.jpg",
+          "caption": "陈太乙品牌图"
+        }
+      ],
+      "notes": "商务部官方品牌页；图片下载成功。",
+      "local_path": "docs/about/02.chen-huan-zhang/archive/items/chen-taiyi-old-brand-museum"
+    },
+    {
+      "slug": "chen-xuebing-interview",
+      "title": "陈学兵谈“陈太乙”中药号",
+      "title_en": "Chen Xuebing on the Chen Taiyi pharmacy",
+      "date": "口述史项目（出版/发布年代未确认）",
+      "outlet": "武汉工商业家族口述史 / whcbs.com",
+      "url": "http://www.whcbs.com/Upload/BookReadFile/202002/21a0a7a0ed0243b6a34fb28eaa9ef01c/ops/chapter013.html",
+      "type": "oral_history",
+      "summary": "陈学兵口述谈陈太乙中药号，提到“陈太乙”的创始人是陈焕章；业慧姐姐是陈宏愚的姑妈、也是陈树三的女儿，其说法与陈学兵所知略有不同但基本差不多。该口述涉及家族记忆与创始人事迹的交叉印证。",
+      "images": [],
+      "notes": "页面返回 HTTP 422；正文据搜索摘要。",
+      "local_path": "docs/about/02.chen-huan-zhang/archive/items/chen-xuebing-interview"
+    },
+    {
+      "slug": "chinanews-old-pharmacy",
+      "title": "网友开设网上博物馆 回放老药店老码头繁华细节",
+      "title_en": "Online museum recalls old Hankou pharmacies and docks",
+      "date": "2012-02-22",
+      "outlet": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2012/02-22/3687620.shtml",
+      "type": "media_report",
+      "summary": "中新网报道武汉网友开设网上博物馆，展示清末汉口仁济医院、陈太乙药店药罐等实物照片，回放老药店与老码头繁华细节。文中提及陈太乙1922年创办、1952年等沿革信息（页面抓取文字编码异常，仅保留图片与摘要）。",
+      "images": [
+        {
+          "file": "img/01.jpg",
+          "source_url": "http://www.chinanews.com/cr/2012/0222/3214724153.jpg",
+          "caption": "清末汉口仁济医院"
+        },
+        {
+          "file": "img/02.jpg",
+          "source_url": "http://www.chinanews.com/cr/2012/0222/1682326587.jpg",
+          "caption": "陈太乙药店的药罐"
+        }
+      ],
+      "notes": "页面正文抓取出现编码异常；图片已下载。",
+      "local_path": "docs/about/02.chen-huan-zhang/archive/items/chinanews-old-pharmacy"
+    },
+    {
+      "slug": "wuhan-sw-chen-taiyi",
+      "title": "必选上品道地药材，陈太乙精制鲜明饮片",
+      "title_en": "Chen Taiyi: premium herbs and refined slices",
+      "date": "2020-09-30",
+      "outlet": "武汉市商务局《武汉老字号》",
+      "url": "https://sw.wuhan.gov.cn/ztzl_26/swzt/gnmy/202009/t20200930_1459584.shtml",
+      "type": "brand_record",
+      "summary": "武汉市商务局《武汉老字号》有声版文章：陈太乙位于江汉区民权路113号；1922年洪湖新堤人陈焕章投资6000银元创办，注册所有人四子陈正权；1957年公私合营，制药部并入健民制药厂；1964年转为国营；1990年并入江汉区中药材公司；1992年扩建；2001年改制为武汉初开堂药业有限公司陈太乙药店及参茸分公司。",
+      "images": [
+        {
+          "file": "img/01.jpg",
+          "source_url": "https://sw.wuhan.gov.cn/material/picture/01.jpg",
+          "caption": "陈太乙相关图1"
+        },
+        {
+          "file": "img/02.jpg",
+          "source_url": "https://sw.wuhan.gov.cn/material/picture/02.jpg",
+          "caption": "陈太乙相关图2"
+        },
+        {
+          "file": "img/03.jpg",
+          "source_url": "https://sw.wuhan.gov.cn/material/picture/03.jpg",
+          "caption": "陈太乙相关图3"
+        }
+      ],
+      "notes": "图片为页面通用素材图，需人工核对是否与陈太乙正文对应。",
+      "local_path": "docs/about/02.chen-huan-zhang/archive/items/wuhan-sw-chen-taiyi"
+    }
+  ]
+}

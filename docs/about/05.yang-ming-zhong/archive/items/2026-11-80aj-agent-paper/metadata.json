@@ -1,0 +1,13 @@
+{
+  "slug": "2026-11-80aj-agent-paper",
+  "title": "追了25年才追上：2001年中国论文已系统设计多Agent协作架构",
+  "title_en": "Catching up after 25 years: a 2001 paper already designed multi-agent collaboration",
+  "date": "2026-11-23",
+  "outlet": "80AJ",
+  "url": "https://www.80aj.com/2026/11/23/multi-agent-architecture-2001/",
+  "type": "media_report",
+  "summary": "80AJ评论文章：V2EX网友分享盛步云、杨明忠2001年论文；文章归纳论文已系统讨论Agent自主行动、学习记忆、人机交流、相互协调与应变，并划分三种多Agent结构和五类Agent。核心观点：Agent概念并非大模型时代发明，大模型补上推理短板才让智能体落地。",
+  "images": [],
+  "notes": "页面内仅有广告横幅图，无文章配图。",
+  "local_path": "docs/about/05.yang-ming-zhong/archive/items/2026-11-80aj-agent-paper"
+}
