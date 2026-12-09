@@ -23,11 +23,9 @@ G0:
 - 杨昆(Herbert)
 
 G+1:
-- 杨*Z(Brandon)
+- Brandon Yang（杨忱智）
 - Megan Yang（杨丹青）
 - Hannah Yang（杨楚翰）
-
-Megan Yang（杨丹青）与 Hannah Yang（杨楚翰）是 Steve Yang（杨青）与 Iris Chu 的女儿，Brandon 的堂姐妹；按你的要求不在 Mermaid 树中展开。
 
 ```mermaid
 flowchart LR
@@ -87,7 +85,7 @@ G0:
 - 杨昆(Herbert)
 
 G+1:
-- 杨*Z
+- Brandon Yang（杨忱智）
 
 ```mermaid
 flowchart LR
