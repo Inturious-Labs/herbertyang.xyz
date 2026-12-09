@@ -23,9 +23,9 @@ G0:
 - 杨昆(Herbert)
 
 G+1:
-- Brandon Yang（杨忱智）
 - Megan Yang（杨丹青）
 - Hannah Yang（杨楚翰）
+- Brandon Yang（杨忱智）
 
 ```mermaid
 flowchart LR
