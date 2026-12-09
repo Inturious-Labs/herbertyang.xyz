@@ -3,6 +3,7 @@
 
 const lightCodeTheme = require('prism-react-renderer/themes/github');
 const darkCodeTheme = require('prism-react-renderer/themes/dracula');
+const {GlobExcludeDefault} = require('@docusaurus/utils');
 
 // Enable draft mode when running npm run start
 const isDraftMode = process.env.DOCUSAURUS_DRAFT_MODE === 'true';
@@ -76,6 +77,9 @@ const config = {
 
         docs: { 
           sidebarPath: require.resolve('./sidebars.js'),
+          exclude: isDraftMode
+            ? GlobExcludeDefault // Dev mode keeps internal archive pages visible
+            : [...GlobExcludeDefault, '**/archive/**'], // Production excludes internal archive pages
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           // editUrl:
